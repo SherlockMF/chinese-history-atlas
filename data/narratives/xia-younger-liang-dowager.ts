@@ -53,7 +53,7 @@ export const xiaYoungerLiangDowager: Narrative = {
           "end": 27
         }
       ],
-      "interpretation": "嵬名阿吴之名据清代辑史，原音候选未回听。首领讨杀与太后独掌兵政，不等于已证太后亲签杀令。1092洪德寨易服逃走与1098平夏剺面退走分年分役。"
+      "interpretation": "嵬名阿吴之名据清代辑史。首领讨杀与太后独掌兵政，不等于已证太后亲签杀令。1092洪德寨易服逃走与1098平夏剺面退走分年分役。"
     },
     {
       "id": "border-forts",

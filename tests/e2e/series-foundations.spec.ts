@@ -64,21 +64,20 @@ test("northern series has paths, timeline, people and dated atlas maps", async (
   await expect(page.getByRole("link", { name: /李静训去世与安葬/ }).first()).toBeVisible();
 });
 
-test("modern source details stay in the viewport and can scroll on a short screen", async ({ page }) => {
+test("source markers stay in the viewport on a short screen", async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 240 });
   await page.goto("/series/northern-qi-zhou-sui/people");
-  const marker = page.getByRole("note", { name: /sui.*upper/ }).first();
+  const marker = page.getByRole("note", { name: "专题主线、史料扩展", exact: true }).first();
   await marker.scrollIntoViewIfNeeded();
   await marker.focus();
   const tooltip = page.locator(`[id="${await marker.getAttribute("aria-controls")}"]`);
   await expect(tooltip).toBeVisible();
-  await tooltip.focus();
+  await expect(tooltip).toHaveText("专题主线、史料扩展");
+  await expect(tooltip).not.toHaveAttribute("tabindex");
   const box = await tooltip.boundingBox();
   expect(box).not.toBeNull();
   expect(box!.x).toBeGreaterThanOrEqual(0);
   expect(box!.y).toBeGreaterThanOrEqual(0);
   expect(box!.x + box!.width).toBeLessThanOrEqual(390);
   expect(box!.y + box!.height).toBeLessThanOrEqual(240);
-  await tooltip.press("End");
-  await expect.poll(() => tooltip.evaluate((element) => element.scrollTop)).toBeGreaterThan(0);
 });

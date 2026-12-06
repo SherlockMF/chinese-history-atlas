@@ -155,7 +155,7 @@ export const liShierZhangzongCourt: Narrative = {
       "id": "jinshi-10",
       "title": "《金史》卷10 · 章宗纪二",
       "url": "https://zh.wikisource.org/zh-hant/金史/卷10",
-      "note": "承安元年十二月李仁惠劳军：授官11000人、赏近20000人、银20万两；并非原稿所说200万。"
+      "note": "承安元年十二月李仁惠劳军：授官11000人、赏近20000人、银20万两。"
     },
     {
       "id": "jinshi-100",

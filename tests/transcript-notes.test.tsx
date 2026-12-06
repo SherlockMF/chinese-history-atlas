@@ -42,7 +42,7 @@ describe("TranscriptNotes", () => {
     );
 
     expect(
-      screen.getByText("逐字稿不是史料原文，也不是已经核定的史实"),
+      screen.getByText("哪些事有史可查，哪些地方仍有争议？"),
     ).toBeInTheDocument();
     expect(screen.getAllByRole("heading", { level: 2 })).toHaveLength(7);
     expect(screen.getByRole("heading", { name: /黄巢起义/ })).toBeInTheDocument();
@@ -51,6 +51,7 @@ describe("TranscriptNotes", () => {
     ).toBeInTheDocument();
     expect(screen.getByRole("heading", { name: "来源账本" })).toBeInTheDocument();
     expect(screen.getAllByText("需语境").length).toBeGreaterThan(0);
-    expect(screen.getAllByText("逐字稿错讹").length).toBeGreaterThan(0);
+    expect(screen.getAllByText("史实订正").length).toBeGreaterThan(0);
+    expect(document.body).not.toHaveTextContent(/逐字稿|校订稿|源文件|\d{2}:\d{2}:\d{2}/);
   });
 });

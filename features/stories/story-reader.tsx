@@ -3,8 +3,6 @@ import { narrativeCatalog } from "@/data/narratives/catalog";
 import type { Narrative } from "@/types/narrative";
 import type { HistoricalEvent } from "@/types/history";
 
-const paragraphLabel = (value: number) => `P${String(value).padStart(3, "0")}`;
-
 export function StoryReader({ story, seriesSlug, seriesTitle, events }: {
   story: Narrative;
   seriesSlug: string;
@@ -15,6 +13,7 @@ export function StoryReader({ story, seriesSlug, seriesTitle, events }: {
   const position = peers.findIndex(item => item.slug === story.slug);
   const previous = peers[position - 1];
   const next = peers[position + 1];
+  const furtherReading = (story.relatedStorySlugs ?? []).flatMap(slug => narrativeCatalog.filter(item => item.slug === slug));
   const related = events.filter(event => story.eventIds.includes(event.id));
   const chars = story.lead.length + story.sections.reduce((total, section) => total
     + section.paragraphs.join("").length + (section.interpretation?.length ?? 0)
@@ -40,7 +39,7 @@ export function StoryReader({ story, seriesSlug, seriesTitle, events }: {
             </a>
           </li>)}
         </ol>
-        <a href="#reading-sources" className="mt-3 inline-flex min-h-11 items-center text-xs text-muted underline underline-offset-4 focus-visible:outline-cinnabar">阅读依据与原稿定位 ↓</a>
+        <a href="#reading-sources" className="mt-3 inline-flex min-h-11 items-center text-xs text-muted underline underline-offset-4 focus-visible:outline-cinnabar">阅读依据 ↓</a>
       </nav>
 
       <div className="min-w-0 max-w-[44rem]">
@@ -80,21 +79,18 @@ export function StoryReader({ story, seriesSlug, seriesTitle, events }: {
               <p className="mt-1 text-sm leading-7 text-muted">{source.note}</p>
             </li>)}
           </ol>
-          <details className="mt-8 border-y border-ink/10 py-4">
-            <summary className="min-h-11 cursor-pointer py-2 text-sm text-muted focus-visible:outline-cinnabar">原稿段落定位</summary>
-            <div role="region" aria-label="原稿定位明细" className="pb-3 pt-2 text-xs leading-7 text-muted">
-              <p>以下为整理所参考的原稿范围。引用范围包含校正、评论与未逐句采用的内容，不代表整段照录。</p>
-              <ul className="mt-3 space-y-2">{story.sections.map(section => <li key={section.id}>
-                <span className="text-ink">{section.title}</span>：{section.transcripts.map(ref => `${ref.file.replace("_clean_v1.md", "")} · ${paragraphLabel(ref.start)}–${paragraphLabel(ref.end)}`).join("；")}
-              </li>)}</ul>
-            </div>
-          </details>
         </section>
 
         {related.length > 0 ? <section aria-label="相关历史事件" className="mt-9">
           <h2 className="font-serif text-xl">回到历史主线</h2>
           <ul className="mt-3 space-y-2">{related.map(event => <li key={event.id}><Link href={`/explore/${event.id}?series=${seriesSlug}`} className="inline-flex min-h-11 items-center text-sm leading-7 text-cinnabar underline underline-offset-4 focus-visible:outline-cinnabar">{event.startYear} · {event.title} →</Link></li>)}</ul>
         </section> : null}
+        {furtherReading.length > 0 && <section aria-label="跨专题延伸阅读" className="mt-9">
+          <h2 className="font-serif text-xl">沿这条线继续读</h2>
+          <ul className="mt-3 space-y-2">{furtherReading.map(item => <li key={item.slug}>
+            <Link href={`/series/${item.seriesId}/stories/${item.slug}`} className="inline-flex min-h-11 items-center text-sm leading-7 text-cinnabar underline underline-offset-4">{item.title} →</Link>
+          </li>)}</ul>
+        </section>}
         <nav aria-label="前后篇" className="mt-12 grid gap-5 border-t border-ink/20 pt-7 sm:grid-cols-2">
           {previous ? <Link href={`/series/${seriesSlug}/stories/${previous.slug}`} className="min-h-20 py-3 focus-visible:outline-cinnabar"><span className="text-xs text-muted">← 上一篇</span><span className="mt-2 block font-serif text-lg leading-8">{previous.title}</span></Link> : <Link href={`/series/${seriesSlug}`} className="inline-flex min-h-20 items-center text-sm text-muted underline underline-offset-4 focus-visible:outline-cinnabar">返回{seriesTitle}</Link>}
           {next ? <Link href={`/series/${seriesSlug}/stories/${next.slug}`} className="min-h-20 py-3 sm:text-right focus-visible:outline-cinnabar"><span className="text-xs text-muted">下一篇 →</span><span className="mt-2 block font-serif text-lg leading-8">{next.title}</span></Link> : <Link href={`/series/${seriesSlug}/stories`} className="inline-flex min-h-20 items-center text-sm text-cinnabar underline underline-offset-4 sm:justify-end focus-visible:outline-cinnabar">回到故事目录 →</Link>}

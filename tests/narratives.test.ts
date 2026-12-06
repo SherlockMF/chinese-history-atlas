@@ -1,3 +1,4 @@
+import { jinSixteenEpisodes } from "@/data/series/jin-sixteen-kingdoms/episodes";
 import xiaTombsDescendantMemoryReview from "@/docs/research/dynasty-narratives/xia-tombs-descendant-memory-review.json";
 import xiaLastCitiesTwoEndingsReview from "@/docs/research/dynasty-narratives/xia-last-cities-two-endings-review.json";
 import xiaDewangLastAllianceReview from "@/docs/research/dynasty-narratives/xia-dewang-last-alliance-review.json";
@@ -257,7 +258,7 @@ describe("dynasty narratives", () => {
 
   it("keeps catalog links, section anchors, sources and transcript ranges resolvable", async () => {
     const repo = getSeriesRepository();
-    expect(narratives).toHaveLength(244);
+    expect(narratives).toHaveLength(251);
     expect(chenFallsReview.rows).toHaveLength(52);
     expect(new Set(narrativeCatalog.map(item => item.slug)).size).toBe(narrativeCatalog.length);
     for (const item of narrativeCatalog) {
@@ -269,6 +270,7 @@ describe("dynasty narratives", () => {
       const people = await repo.getSeriesPeople(item.seriesId);
       for (const id of item.eventIds) expect(events.some(event => event.id === id), id).toBe(true);
       for (const id of item.personIds) expect(people.some(person => person.id === id), id).toBe(true);
+      for (const slug of story.relatedStorySlugs ?? []) expect(narrativeCatalog.some(peer => peer.slug === slug), slug).toBe(true);
       expect(new Set(story.sections.map(section => section.id)).size).toBe(story.sections.length);
       expect(new Set(story.sources.map(source => source.id)).size).toBe(story.sources.length);
       for (const section of story.sections) {
@@ -278,6 +280,14 @@ describe("dynasty narratives", () => {
           expect(story.sources.find(source => source.id === id)?.url).toMatch(/^https:\/\//);
         }
         for (const ref of section.transcripts) {
+          if (ref.unit === "seconds") {
+            const episode = jinSixteenEpisodes.find(item => item.file === ref.file);
+            expect(episode, ref.file).toBeDefined();
+            expect(ref.start).toBeGreaterThanOrEqual(0);
+            expect(ref.end).toBeGreaterThan(ref.start);
+            expect(ref.end).toBeLessThanOrEqual(episode!.duration);
+            continue;
+          }
           const file = baseline.files.find(file => file.file === ref.file);
           expect(file, ref.file).toBeTruthy();
           expect(ref.start).toBeGreaterThan(0);

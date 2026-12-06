@@ -30,7 +30,7 @@ export const daliEarlyKingsGaoRise: Narrative = {
           "end": 89
         }
       ],
-      "interpretation": "董氏与高氏早期交替及三十七部各次叛乱的具体姓名未以转写拼谱；不使用现代人格类型推测君主。不推所有僧王任同一寺方丈。"
+      "interpretation": "董氏与高氏交替之际的人物世系，以及三十七部历次叛乱的参与者，仍待考。不推所有僧王任同一寺方丈。"
     },
     {
       "id": "songborder",

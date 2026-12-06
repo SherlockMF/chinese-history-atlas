@@ -205,13 +205,13 @@ describe("Timeline track filters", () => {
   it("shows source markers and accessible meanings on event nodes", () => {
     render(<Timeline events={fixtureEvents} />);
 
-    expect(screen.getByLabelText("第04集主线")).toHaveTextContent("¹");
+    expect(screen.getByLabelText("专题主线")).toHaveTextContent("¹");
     expect(screen.getByLabelText("史料扩展")).toHaveTextContent("²");
-    expect(screen.getByLabelText("第04集主线、史料扩展")).toHaveTextContent(
+    expect(screen.getByLabelText("专题主线、史料扩展")).toHaveTextContent(
       "¹²",
     );
     expect(
-      screen.getByLabelText("第06集主线、史料扩展、存在异说"),
+      screen.getByLabelText("专题主线、史料扩展、存在异说"),
     ).toHaveTextContent("¹²³");
   });
 
@@ -220,7 +220,7 @@ describe("Timeline track filters", () => {
     render(<TimelineEventNode event={fixtureEvents[0]} />);
 
     const link = screen.getByRole("link", { name: "查看后晋建立详情" });
-    const marker = screen.getByLabelText("第04集主线");
+    const marker = screen.getByLabelText("专题主线");
 
     expect(link).toHaveAttribute(
       "href",

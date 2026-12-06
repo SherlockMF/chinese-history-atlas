@@ -252,6 +252,13 @@ describe("story routes", () => {
       { seriesSlug: "northern-wei", storySlug: "heyin" },
       { seriesSlug: "northern-wei", storySlug: "yuan-ziyou" },
       { seriesSlug: "northern-wei", storySlug: "wei-split" },
+      { seriesSlug: "jin-sixteen-kingdoms", storySlug: "cheng-han-refugees" },
+      { seriesSlug: "jin-sixteen-kingdoms", storySlug: "han-zhao-and-shi-hu" },
+      { seriesSlug: "jin-sixteen-kingdoms", storySlug: "ran-wei-and-ye" },
+      { seriesSlug: "jin-sixteen-kingdoms", storySlug: "murong-ke-and-former-yan" },
+      { seriesSlug: "jin-sixteen-kingdoms", storySlug: "wang-meng-and-fu-jian" },
+      { seriesSlug: "jin-sixteen-kingdoms", storySlug: "helian-bobo-and-the-yans" },
+      { seriesSlug: "jin-sixteen-kingdoms", storySlug: "people-and-translations" },
     ]);
   });
   it("returns not found for a valid story under a different series", async () => {

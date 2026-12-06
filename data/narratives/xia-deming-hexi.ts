@@ -24,7 +24,7 @@ export const xiaDemingHexi: Narrative = {
           "end": 174
         }
       ],
-      "interpretation": "誓表与宋辽关系据史籍；有疑义的转写尚未回听，不以候选词判断外交动作。"
+      "interpretation": "誓表与宋辽关系据史籍。"
     },
     {
       "id": "hexi-and-xingzhou",

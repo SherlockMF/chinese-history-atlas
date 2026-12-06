@@ -14,7 +14,7 @@ export function validateTranscriptNotes(
   const sourceIds = new Set(sources.map((source) => source.id));
   const ids = new Set<string>();
 
-  if (episodes.length !== 6) errors.push("必须完整覆盖六集逐字稿");
+  if (episodes.length !== 6) errors.push("必须覆盖六个资料笔记主题");
 
   for (const episode of episodes) {
     for (const item of [...episode.findings, ...episode.knowledgePoints]) {

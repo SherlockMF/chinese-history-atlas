@@ -65,7 +65,7 @@ export const dongdanDuanwan: Narrative = {
           "end": 139
         }
       ],
-      "interpretation": "口述的小石房子指向祖州遗迹，但现引地理志只证陵寝与铸像，未亲核遗迹停棺功能，不冒充已确定考古结论。"
+      "interpretation": "所引地理志记载了祖州的陵寝与铸像。遗址中石室的用途仍待考。"
     },
     {
       "id": "three-sons-firewood",

@@ -1,3 +1,5 @@
+import { jinSixteenEventEvidence } from "./series/jin-sixteen-kingdoms/event-evidence";
+
 export interface EventEvidenceEntry {
   reference: string;
   dateLabel: string;
@@ -9,6 +11,7 @@ export interface EventEvidenceEntry {
 
 // 简体转录中的短节录；核对范围是下列句子，不是对该卷全部文字的校勘。
 export const eventEvidence: Record<string, EventEvidenceEntry[]> = {
+  ...jinSixteenEventEvidence,
   "later-tang-founded": [{
     reference: "《资治通鉴》卷二百七十二《后唐纪一》", dateLabel: "同光元年四月（923）",
     quote: "晋王筑坛于魏州牙城之南，夏，四月，己巳，升坛，祭告上帝，遂即皇帝位，国号大唐，大赦，改元。",

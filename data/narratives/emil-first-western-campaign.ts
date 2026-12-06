@@ -76,7 +76,7 @@ export const emilFirstWesternCampaign: Narrative = {
           "end": 68
         }
       ],
-      "interpretation": "初次西征失利的日期和路线在研究中歧异；不将节目对白或地形饮食猜测写为已证战报。"
+      "interpretation": "初次西征失利的日期和路线在研究中歧异，沿途见闻亦缺少可互证的记录。"
     },
     {
       "id": "eastern-pressure",

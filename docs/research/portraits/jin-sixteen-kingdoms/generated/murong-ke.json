@@ -1,0 +1,12 @@
+{
+  "id": "murong-ke",
+  "name": "慕容恪",
+  "representativeAge": 45,
+  "prompt": "中国历史网站五胡十六国人物艺术想象肖像：慕容恪。约四十五岁，高瘦、面颊棱角分明，中等胡须，青灰交领衣和深色小冠，神态沉静。独立单人胸像，完整头顶和双肩落在画面内，竖幅3:4，温润水彩与淡墨线条，略写实的面容，柔和纸纹暖米色背景，克制配色，第四世纪末以前的中国北方服饰语境（僧衣依译师身份）。无文字、题款、边框、武器、道具或水印。",
+  "reference": null,
+  "note": "画中约45岁，为创作设定。容貌与服饰细节均为艺术想象。",
+  "generator": "built-in image_gen",
+  "asset": "public/portraits/jin-sixteen-kingdoms/murong-ke.webp",
+  "width": 864,
+  "height": 1152
+}

@@ -122,7 +122,7 @@ export const chanzhouCrisis: Narrative = {
           "end": 178
         }
       ],
-      "interpretation": "辽八九万、宋二十万未据所列原典确定；太后责骂和契丹口音为拟演。弩种仅据床子弩，不据后世称谓断定八牛构制；未回听音频。"
+      "interpretation": "辽八九万、宋二十万未据所列原典确定；太后责骂和契丹口音为拟演。弩种仅据床子弩，不据后世称谓断定八牛构制。"
     },
     {
       "id": "peace-track",

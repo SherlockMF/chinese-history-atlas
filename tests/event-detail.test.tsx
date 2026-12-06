@@ -98,7 +98,7 @@ describe("EventDetail", () => {
 
     expect(
       screen.getByRole("note", {
-        name: "第02、03集主线、史料扩展、存在异说",
+        name: "专题主线、史料扩展、存在异说",
       }),
     ).toHaveTextContent("¹²³");
     const bibliography = screen.getByRole("region", { name: "参考书目" });

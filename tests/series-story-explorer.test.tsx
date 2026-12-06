@@ -43,7 +43,7 @@ describe("SeriesStoryExplorer", () => {
     expect(detail).toHaveTextContent("巍山");
     expect(detail).toHaveTextContent("最南");
     expect(screen.getByText(/相对方位示意.*不是疆界/)).toBeVisible();
-    expect(screen.getByText(/大理（上）.*P035–P040/)).toBeInTheDocument();
+    expect(screen.queryByText(/大理（上）.*P035–P040/)).not.toBeInTheDocument();
     expect(screen.getByRole("link", { name: /大理州人民政府.*隋唐时期/ })).toHaveAttribute("href", expect.stringContaining("dali.gov.cn"));
     for (const name of ["浪穹诏", "邆赕诏", "施浪诏", "越析诏", "蒙嶲诏", "蒙舍诏"]) {
       expect(screen.getByRole("button", { name })).toBeInTheDocument();
@@ -88,7 +88,7 @@ describe("SeriesStoryExplorer", () => {
     for (const link of within(sources).getAllByRole("link")) {
       expect(link).toHaveAttribute("href", expect.stringMatching(/^https:\/\//));
     }
-    expect(sources).toHaveTextContent(/P\d{3}/);
+    expect(sources).not.toHaveTextContent(/P\d{3}/);
     expect(screen.getByRole("region", { name: "图解说明" }).textContent!.length).toBeGreaterThan(55);
   });
 });

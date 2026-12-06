@@ -1,6 +1,22 @@
 import type { PersonPortraitData } from "@/data/portraits";
 
 export const jinSixteenPortraits: Record<string, PersonPortraitData> = {
+  "shi-hu": {
+    src: "/portraits/jin-sixteen-kingdoms/shi-hu.webp", width: 864, height: 1152, kind: "imagined",
+    note: "画中约50岁，为创作设定。容貌与服饰细节均为艺术想象。",
+  },
+  "murong-ke": {
+    src: "/portraits/jin-sixteen-kingdoms/murong-ke.webp", width: 864, height: 1152, kind: "imagined",
+    note: "画中约45岁，为创作设定。容貌与服饰细节均为艺术想象。",
+  },
+  "wang-meng": {
+    src: "/portraits/jin-sixteen-kingdoms/wang-meng.webp", width: 864, height: 1152, kind: "imagined",
+    note: "画中约48岁，为创作设定。容貌与服饰细节均为艺术想象。",
+  },
+  "kumarajiva": {
+    src: "/portraits/jin-sixteen-kingdoms/kumarajiva.webp", width: 864, height: 1152, kind: "imagined",
+    note: "画中约55岁，为创作设定。容貌与服饰细节均为艺术想象。",
+  },
   "sima-yan": {
     "src": "/portraits/jin-sixteen-kingdoms/sima-yan.webp",
     "width": 1086,

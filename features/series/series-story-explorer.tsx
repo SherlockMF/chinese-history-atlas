@@ -136,7 +136,6 @@ function StoryContent({ story }: { story: SeriesStory }) {
     </div>
     <section aria-label="阅读依据" className="mt-6 border-l-2 border-ink/20 pl-5">
       <h4 className="font-serif text-base">阅读依据</h4>
-      <p className="mt-2 text-xs leading-6 text-muted">选题线索：{story.transcripts.map((transcript, index) => <span key={`${transcript.file}-${transcript.paragraphs}`}>{index ? "；" : ""}{transcript.file.replace("_clean_v1.md", "")} · {transcript.paragraphs}</span>)}。逐字稿用于定位话题，具体解释据以下材料核对。</p>
       <ol className="mt-3 space-y-3">{story.sources.map((source, index) => <li key={source.id} id={`${instanceId}-source-${source.id}`} className="scroll-mt-24 text-xs leading-6">
         <a href={source.url} target="_blank" rel="noreferrer noopener" className="break-words border-b border-ink/25 text-ink hover:border-cinnabar hover:text-cinnabar focus-visible:outline-2 focus-visible:outline-cinnabar">[{index + 1}] {source.title} ↗<span className="sr-only">（新窗口）</span></a>
         <p className="mt-1 text-muted">{source.note}</p>

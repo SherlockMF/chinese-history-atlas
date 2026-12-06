@@ -65,6 +65,6 @@ export const heyin: Narrative = {
   sources: [
     { id: "tongjian-152", title: "《资治通鉴》卷152 · 大通二年", url: "https://zh.wikisource.org/zh-hans/資治通鑑/卷152", note: "校读高欢献策、元子攸秘密联络与铸铜像、河阴杀戮、遣使传话、劝进与四铸金像、叩头谢罪、城中逃亡及宗室南奔。史书对话与占验按记载转述，不把占验当作天命存在的证据。" },
     { id: "tongjian-153", title: "《资治通鉴》卷153 · 中大通元年", url: "https://zh.wikisource.org/zh-hans/資治通鑑/卷153", note: "用于529年元颢、陈庆之进入洛阳与尔朱荣反攻的后果衔接；本篇概述北伐与洛阳易手的主干，未展开完整战史。" },
-    { id: "tongjian-154", title: "《资治通鉴》卷154 · 中大通二年", url: "https://zh.wikisource.org/zh-hans/資治通鑑/卷154", note: "核对尔朱荣后来死于元子攸宫中刺杀，避免把高欢与尔朱氏之后的战争倒填为其死因。原稿替高欢再铸像的设想属于戏谑，不作为另一次真实占验。" },
+    { id: "tongjian-154", title: "《资治通鉴》卷154 · 中大通二年", url: "https://zh.wikisource.org/zh-hans/資治通鑑/卷154", note: "核对尔朱荣后来死于元子攸宫中刺杀，避免把高欢与尔朱氏之后的战争倒填为其死因。" },
   ],
 };

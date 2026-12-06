@@ -5,6 +5,14 @@ import { StoryReader } from "@/features/stories/story-reader";
 import { StoryLinks } from "@/features/stories/story-links";
 
 describe("StoryReader", () => {
+  it("links the Ran Wei narrative to its historical sources without recording details", () => {
+    const story = getNarrative("jin-sixteen-kingdoms", "ran-wei-and-ye");
+    expect(story).toBeTruthy();
+    render(<StoryReader story={story!} seriesSlug="jin-sixteen-kingdoms" seriesTitle="五胡十六国" events={[]} />);
+    const sources = screen.getByRole("region", { name: "阅读依据" });
+    expect(within(sources).getByRole("link", { name: /《资治通鉴》卷九十九/ })).toHaveAttribute("href", expect.stringContaining("卷099"));
+    expect(document.body).not.toHaveTextContent(/逐字稿|原稿定位|录音时间|00:09:36/);
+  });
   it("renders continuous chapters with working contents and source anchors", () => {
     const story = getNarrative("northern-qi-zhou-sui", "pingyang")!;
     const { container } = render(<StoryReader story={story} seriesSlug={story.seriesId} seriesTitle="北齐北周与隋" events={[]} />);
@@ -30,7 +38,7 @@ describe("StoryReader", () => {
     expect(poem).toHaveTextContent("编者释义");
     expect(screen.getAllByText("文学流传").length).toBeGreaterThan(0);
     expect(screen.getByRole("region", { name: "阅读依据" })).toHaveTextContent("仅查阅摘要");
-    expect(screen.getByText(/原稿段落定位/)).toBeInTheDocument();
+    expect(screen.queryByText(/原稿段落定位/)).not.toBeInTheDocument();
   });
 });
 

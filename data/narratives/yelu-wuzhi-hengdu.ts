@@ -166,7 +166,7 @@ export const yeluWuzhiHengdu: Narrative = {
       "id": "liao-77",
       "title": "《辽史》卷七十七·屋质、吼、安抟、洼传",
       "url": "https://zh.wikisource.org/zh-hant/遼史/卷77",
-      "note": "拥立集团、安抟假传李胡死讯及父亲旧怨、家属人质、书信离间、筹与双方责问的完整叙述；长段对话作为传记记述而非录音实录。"
+      "note": "拥立集团、安抟假传李胡死讯及父亲旧怨、家属人质、书信离间、筹与双方责问的完整叙述。长段对话据本传转述。"
     },
     {
       "id": "liao-72",

@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import { findSeriesBySlug, getRouteSeries } from "@/data/series";
 import { getEventSeries, getSeriesRepository } from "@/lib/repositories/series-repository";
 import { seedData } from "@/data/seed";
+import { eventEvidence } from "@/data/event-evidence";
 import { validateHistoryData } from "@/lib/validation/history-data";
 
 const id = "jin-sixteen-kingdoms";
@@ -19,6 +20,19 @@ describe("Two Jin and Sixteen Kingdoms integration", () => {
       expect(getRouteSeries(`/explore/${eventId}`, id).id).toBe(id);
       expect(seedData.events.filter(event => event.id === eventId)).toHaveLength(1);
     }
+  });
+  it("provides primary-source excerpts for every event listed in the topic", async () => {
+    const events = await getSeriesRepository().getSeriesEvents(id);
+    for (const event of events) {
+      expect(eventEvidence[event.id]?.length, event.id).toBeGreaterThan(0);
+    }
+    expect(eventEvidence["jin-former-yan-founded"].map(entry => entry.dateLabel)).toEqual([
+      "337年", "341年正月", "341年二月", "342年十月",
+    ]);
+    expect(eventEvidence["jin-ran-wei"].map(entry => entry.quote)).toEqual(expect.arrayContaining([
+      expect.stringContaining("更国号曰卫"),
+      expect.stringContaining("国号大魏"),
+    ]));
   });
   it("exposes original plates, eight key year reconstructions and an explicitly later epilogue", async () => {
     const snapshots = await getSeriesRepository().getSeriesMapSnapshots(id);

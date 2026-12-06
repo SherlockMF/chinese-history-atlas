@@ -38,15 +38,15 @@ describe("shared history model", () => {
     ] };
     expect(validateHistoryData({ ...seedData, people: [...seedData.people, entity] })).toEqual([]);
   });
-  it("renders modern transcript references without the legacy six-episode label", () => {
+  it("exposes provenance without exposing internal episode identifiers", () => {
     render(<SourceMarker entity={person} />);
-    expect(screen.getByLabelText(/隋！生于巅峰/)).toBeInTheDocument();
-    expect(screen.getByLabelText(/northern-southern-dynasties.*northern-zhou-02/)).toBeInTheDocument();
+    expect(screen.getByRole("note", { name: "专题主线、史料扩展" })).toBeVisible();
+    expect(screen.queryByLabelText(/隋！生于巅峰|northern-zhou-02/)).not.toBeInTheDocument();
     expect(screen.queryByLabelText(/六集主线/)).not.toBeInTheDocument();
   });
   it("uses a neutral legend for modern transcript references", () => {
     render(<SourceMarker entity={person} showLegend />);
-    expect(screen.getByText("¹ 逐字稿主线 · ² 史料扩展 · ³ 存在异说")).toBeVisible();
+    expect(screen.getByText("¹ 专题主线 · ² 史料扩展 · ³ 存在异说")).toBeVisible();
   });
   it.each([null, [], [null], [{ sourceSeriesId: "sui", episodeId: 1 }], [{ sourceSeriesId: " ", episodeId: "upper" }]])(
     "rejects malformed or empty modern references: %j", (sourceEpisodes) => {

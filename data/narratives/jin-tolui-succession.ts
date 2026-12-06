@@ -89,7 +89,7 @@ export const jinToluiSuccession: Narrative = {
           "end": 94
         }
       ],
-      "interpretation": "本节人物评价为编辑解读，不把节目“要命的一句话”、公司比喻和毒杀推测写成现场事实。"
+      "interpretation": "人物之间的警告如何影响后来继承，属于推测。现有记载也不足以证实毒杀。"
     },
     {
       "id": "water-two-accounts",

@@ -55,7 +55,7 @@ export const haidongqingTouyu: Narrative = {
           "end": 32
         }
       ],
-      "interpretation": "查干湖头鱼是节目用来帮助理解的今俗类比，不能直接证明与辽代春捺钵相同。春州的现代精确地望未在本篇另作考定；舞宴受辱及“最大误判”属于对行为的解读。"
+      "interpretation": "查干湖头鱼是今俗类比，不能直接证明与辽代春捺钵相同。春州的现代精确地望未在本篇另作考定；舞宴受辱及“最大误判”属于对行为的解读。"
     },
     {
       "id": "wuyaimu-archery",
@@ -76,7 +76,7 @@ export const haidongqingTouyu: Narrative = {
           "end": 34
         }
       ],
-      "interpretation": "从猎受赏见《辽史》卷27及《契丹国志》。节目将吴乞买在旁射猎写成当场转移皇帝注意、化解杀机，所核史源只写“尝从猎”，没有把这一幕定为头鱼宴当天。"
+      "interpretation": "从猎受赏见《辽史》卷27及《契丹国志》。吴乞买随猎见于史书，所核材料只写“尝从猎”，没有把这一幕定为头鱼宴当天。"
     },
     {
       "id": "the-forgotten-appointment",

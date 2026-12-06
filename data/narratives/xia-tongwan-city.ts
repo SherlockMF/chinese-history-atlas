@@ -76,7 +76,7 @@ export const xiaTongwanCity: Narrative = {
           "end": 69
         }
       ],
-      "interpretation": "“唐迁置留下必然隐患”为节目回顾性解读；中山国插叙不倒推党项定居。"
+      "interpretation": "唐代迁置与后来地方割据的关系，属于后见之论；中山国插叙不倒推党项定居。"
     }
   ],
   "sources": [

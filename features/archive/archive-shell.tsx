@@ -14,7 +14,7 @@ import { DiscoveryStatus } from "./discovery-status";
 const RelationshipRecord = dynamic(() => import("./relationship-record").then(m => m.RelationshipRecord), { ssr: false, loading: () => <p className="p-8 text-muted">正在加载关系图…</p> });
 const DevDiscoveryPanel = process.env.NODE_ENV === "development" ? dynamic(() => import("./dev-discovery-panel").then(m => m.DevDiscoveryPanel), { ssr: false }) : () => null;
 const relatedSeries = historySeries.filter(series => series.relatedSiteIds?.includes(liJingxunSite.id));
-const sourceLevels = [["primary", "一手 / 发掘材料"], ["museum", "文博机构公开资料"], ["research", "学术研究解释"], ["transcript", "节目逐字稿"]] as const;
+const sourceLevels = [["primary", "一手 / 发掘材料"], ["museum", "文博机构公开资料"], ["research", "学术研究解释"]] as const;
 
 function Section({ id, number, title, description, children }: { id: string; number: string; title: string; description: string; children: ReactNode }) {
   return <section id={id} aria-labelledby={`${id}-heading`} className="scroll-mt-20 border-t border-ink/20 py-10 sm:py-14"><div className="mb-7 grid gap-3 md:grid-cols-[80px_1fr]"><span className="font-mono text-sm text-cinnabar">{number} /</span><div><h2 id={`${id}-heading`} className="font-serif text-3xl">{title}</h2><p className="mt-3 text-sm leading-7 text-muted">{description}</p></div></div>{children}</section>;
@@ -118,7 +118,7 @@ function ArchiveSession({ initialView, allowDev, fieldAvailable }: { initialView
         <p className="mt-5 text-xs text-muted">另有 {view.total - view.discovered} 个条目尚未记录，名称与内容保持未知。</p>
       </Section>
       <Section id="sources" number="09" title="来源与争议" description="来源随已调查条目开放。原始记录、公开资料与研究解释分别标识。">
-        <div className="grid gap-7 md:grid-cols-2">{sourceLevels.map(([level, label]) => <div key={level}><h3 className="mb-4 border-b border-ink/20 pb-3 font-serif text-xl">{label}</h3>{view.sources.filter(s => s.level === level).map(s => <article key={s.id} id={`source-${s.id}`} className="mb-4 scroll-mt-24 text-sm"><p className="font-mono text-xs text-cinnabar">{s.id}</p><p className="mt-2 font-medium">{s.title}</p><p className="mt-2 text-xs leading-6 text-muted">{s.note}</p>{s.url && <a href={s.url} target="_blank" rel="noreferrer" className="mt-2 inline-block text-xs text-cinnabar underline underline-offset-4">阅读外部原始页面 ↗</a>}</article>)}{!view.sources.some(s => s.level === level) && <p className="text-sm text-muted">{level === "transcript" ? "尚未取得并校订节目逐字稿。" : "当前没有已开放的引用。"}</p>}</div>)}</div>
+        <div className="grid gap-7 md:grid-cols-2">{sourceLevels.map(([level, label]) => <div key={level}><h3 className="mb-4 border-b border-ink/20 pb-3 font-serif text-xl">{label}</h3>{view.sources.filter(s => s.level === level).map(s => <article key={s.id} id={`source-${s.id}`} className="mb-4 scroll-mt-24 text-sm"><p className="font-mono text-xs text-cinnabar">{s.id}</p><p className="mt-2 font-medium">{s.title}</p><p className="mt-2 text-xs leading-6 text-muted">{s.note}</p>{s.url && <a href={s.url} target="_blank" rel="noreferrer" className="mt-2 inline-block text-xs text-cinnabar underline underline-offset-4">阅读外部原始页面 ↗</a>}</article>)}{!view.sources.some(s => s.level === level) && <p className="text-sm text-muted">当前没有已开放的引用。</p>}</div>)}</div>
         <p className="mt-8 border-t border-ink/15 pt-5 text-xs leading-6 text-muted">墓志原件、拓片与发掘简报全文仍待核校。外部文献可能包含尚未在现场发现的内容，可待调查后再阅读。</p>
       </Section>
       <footer className="border-t border-ink/20 py-8 text-xs tracking-widest text-muted">李静训墓调查档案 · 现场负责发现，档案负责理解</footer>

@@ -9,9 +9,9 @@ export const metadata: Metadata = { title: "资料与校勘" };
 export default function NotesPage() {
   return (
     <PageShell
-      eyebrow="Transcript audit · 01—06"
+      eyebrow="五代十国"
       title="资料与校勘"
-      description="这里是方法与出处入口，用于说明六集逐字稿的校订过程；历史内容主体分布在时间线、地图、人物与事件中。"
+      description="从黄巢起义到北宋统一，分六个主题查阅人物、地名和年代的史料依据。"
     >
       <TranscriptNotes episodes={transcriptEpisodes} sources={transcriptSources} />
     </PageShell>

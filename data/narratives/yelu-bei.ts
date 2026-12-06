@@ -31,7 +31,7 @@ export const yeluBei: Narrative = {
           "end": 155
         }
       ],
-      "interpretation": "兄弟此前感情好、从无私怨是口述判断，现有史文不足证全程感情；皇位竞争构成监视背景属于编辑解读。"
+      "interpretation": "兄弟此前有无私怨，现有史文不足以判断；皇位竞争构成监视背景属于编辑解读。"
     },
     {
       "id": "poem-on-the-sea",
@@ -52,7 +52,7 @@ export const yeluBei: Narrative = {
           "end": 156
         }
       ],
-      "interpretation": "以大小山喻兄弟为常见诗义解读；水平一般是节目审美意见，不当诗学定评。"
+      "interpretation": "以大小山喻兄弟为常见诗义解读。"
     },
     {
       "id": "two-letters-south",
@@ -135,7 +135,7 @@ export const yeluBei: Narrative = {
       "id": "liao-71",
       "title": "《辽史》卷71 · 后妃传",
       "url": "https://zh.wikisource.org/zh-hans/辽史/卷71",
-      "note": "“太后常属意於少子李胡”；偏爱动机的节目解读保留为解释，不作史文。"
+      "note": "“太后常属意於少子李胡”。太后为何偏爱少子，史文未详。"
     },
     {
       "id": "tongjian-280",
