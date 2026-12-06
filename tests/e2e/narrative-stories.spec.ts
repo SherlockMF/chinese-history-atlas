@@ -412,6 +412,7 @@ test("南朝刘裕五篇从人物入口连续阅读，诗词与史源可定位",
   await page.goto("/series/southern-dynasties/people");
   await page.getByRole("searchbox", { name: "搜索历史人物" }).fill("刘裕");
   await page.getByRole("button", { name: "选择刘裕", exact: true }).click();
+  await expect(page).toHaveURL(/(?:\?|&)person=liu-yu-song(?:&|$)/);
   await page.getByRole("region", { name: "故事长读" }).getByRole("link", { name: /寄奴出京口/ }).click();
   const slugs = ["liu-yu-origins", "huan-xuan-fall", "liu-yu-northern-campaigns", "liu-yu-shu-campaign", "liu-song-founding"];
   for (const [index, slug] of slugs.entries()) {

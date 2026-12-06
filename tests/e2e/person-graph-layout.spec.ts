@@ -1,15 +1,15 @@
 import { expect, test } from "@playwright/test";
 
-test("three related portraits use the same orthogonal layout as four related portraits", async ({ page }, testInfo) => {
+test("three related portraits sit on the orthogonal layout", async ({ page }, testInfo) => {
   test.skip(testInfo.project.name === "mobile", "Mobile uses the existing relationship list.");
-  await page.goto("/series/jin-sixteen-kingdoms/people?person=fu-jian");
+  await page.goto("/series/jin-sixteen-kingdoms/people?person=murong-ke");
   const graph = page.getByLabel("人物一度关系图", { exact: true });
-  const center = graph.getByLabel("聚焦苻坚", { exact: true });
+  const center = graph.getByLabel("聚焦慕容恪", { exact: true });
   await expect(center).toBeVisible();
   await graph.scrollIntoViewIfNeeded();
   await expect.poll(() => graph.getByRole("img", { name: /画像$/ }).evaluateAll(images => images.length === 4 && images.every(image => (image as HTMLImageElement).complete && (image as HTMLImageElement).naturalWidth > 0))).toBe(true);
   const centerBox = (await center.boundingBox())!;
-  const positions = await Promise.all(["慕容垂", "谢玄", "姚苌"].map(async name => {
+  const positions = await Promise.all(["慕容皝", "慕容垂", "冉闵"].map(async name => {
     const node = graph.getByLabel(`聚焦${name}`, { exact: true });
     await expect(node).toBeVisible();
     return (await node.boundingBox())!;
