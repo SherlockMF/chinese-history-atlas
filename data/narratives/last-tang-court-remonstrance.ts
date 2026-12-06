@@ -50,7 +50,7 @@ export const lastTangCourtRemonstrance: Narrative = {
           "end": 59
         }
       ],
-      "interpretation": "《旧五代史》保留奏疏梗概，武艺与权谋是具体考试要求；“上马、下马”仍是口述概括，建议不等于已经实施。战乱、士人迁徙与军镇用人的分析属于编辑解读。"
+      "interpretation": "《旧五代史》保留奏疏梗概，武艺与权谋是具体考试要求；“上马、下马”是后人的概括，建议不等于已经实施。战乱、士人迁徙与军镇用人的分析属于编辑解读。"
     },
     {
       "id": "protect-speech",
@@ -78,7 +78,7 @@ export const lastTangCourtRemonstrance: Narrative = {
       "id": "tongjian-279",
       "title": "《资治通鉴》卷279",
       "url": "https://zh.wikisource.org/zh-hans/資治通鑑/卷279",
-      "note": "亲读史在德上书、诸臣请罪及马胤孙草诏；另读935延英奏对。原稿叙述顺序不代表两件事发生顺序。"
+      "note": "亲读史在德上书、诸臣请罪及马胤孙草诏；另读935延英奏对。"
     },
     {
       "id": "jiuwudai-47",

@@ -121,7 +121,7 @@ const northernMainlines: MapNarrativeSequence[] = [
     id: "sixteen-foundations", title: "汉赵、成汉兴起", period: "304—316", description: "从刘渊称汉王与李雄据蜀建政出发，观察两个新政治中心与西晋崩解。304年阶段图区分晋名义州郡体系、新建汉成据地及地方军政分据；后续步骤的背景年份另行标明。",
     steps: [
       step("liu-yuan-founds-han", 304, 304, "刘渊称汉王", "刘渊被推举为大单于，继而在左国城称汉王。地图以山西区域节点定位，不以其后来都城平阳替代304年的建政地点；304年完整阶段图补入晋名义州郡与周边背景，汉的初建和新取地区仍作概括，不据点位推定全并州稳定控制。", ["jin-han-zhao-founded"], [node("zuoguocheng", "左国城一带", [111.1, 37.5], undefined, "今山西离石附近的区域参照，不作古城精确定位。")], [s.hanZhao], "political", [[108, 34], [115, 40]]),
-      step("li-xiong-founds-cheng", 304, 304, "李雄据蜀立国", "李雄继承李特、李流的流民军事力量，在成都称成都王，306年进一步称帝建成。蜀地新政权与刘渊的汉各自形成，并非同一场起兵或同一条进军路线。", ["jin-cheng-founded"], [point.chengdu()], [s.cheng, s.liTe], "political", [[101, 28], [108, 34]]),
+      step("li-xiong-founds-cheng", 304, 304, "李雄据蜀立国", "李雄继承李特、李流的流民军事力量，在成都称成都王，306年称帝，国号大成。蜀地新政权与刘渊的汉各自形成，并非同一场起兵或同一条进军路线。", ["jin-cheng-founded"], [point.chengdu()], [s.cheng, s.liTe], "political", [[101, 28], [108, 34]]),
       step("jin-capitals-fall", 316, 281, "两京相继失守，北方秩序重组", "311年汉赵军攻陷洛阳；316年长安晋廷因粮尽援绝投降，西晋结束。两个节点并列提示先后发生的政治变化，不复原军队路线；281年底图不代表此时控制范围。", ["jin-luoyang-falls", "jin-changan-falls"], [point.luoyang(), point.changan()], [s.collapse, s.liuYao], "political", [[106, 32], [116, 38]]),
     ],
   },
@@ -130,16 +130,19 @@ const northernMainlines: MapNarrativeSequence[] = [
     steps: [
       step("two-courts", 319, 327, "同称赵国，各据一方", "刘曜改国号赵，在关中经营朝廷；石勒在襄国称赵王，双方从属关系破裂。长安与襄国并列表示两个政治中心，不连接为行军路线；背景327年已晚于建政八年。", ["jin-two-zhaos"], [point.changan(), point.xiangguo()], [s.liuYao, s.shiLe], "political", [[106, 32], [118, 40]]),
       step("later-zhao-prevails", 329, 327, "石勒灭汉赵，二赵并立结束", "刘曜328年在洛阳战事中被俘，后赵次年继续攻取关中，刘氏政权结束。这里并列洛阳与长安两个先后发生战事的地区；327年底图仍保留汉赵，不将其色块当作329年现状。", ["jin-zhao-unifies"], [point.luoyang(), point.changan()], [s.liuYao, s.shiLeLater], "political", [[106, 32], [116, 38]]),
+      step("shi-hu-moves-to-ye", 335, 327, "石虎废石弘后迁都邺城", "石勒死后，石虎控制禁兵并废石弘。《通鉴》将由襄国迁邺系于335年九月。两座城分别标出后赵新旧中枢，327年的底图早于迁都。", ["jin-shi-hu-takes-power"], [point.xiangguo(), point.ye()], [s.shiHuEarly, s.shiHu], "political", [[112, 34], [117, 39]]),
       step("succession-crisis", 349, 366, "石虎死后，后赵陷入内战", "石虎去世后，石氏诸子和军人集团争位，冉闵控制邺，地方力量纷纷自立。后赵残余延续至351年，不能把349年的危机写成同年全部灭亡；366年底图展示后来分立的格局。", ["jin-zhao-collapse", "jin-ran-wei"], [point.ye(), point.xiangguo()], [s.shiHu, s.yanJun], "political", [[111, 34], [118, 40]]),
     ],
   },
   {
     id: "yan-successions", title: "诸燕兴亡与辽西、河北", period: "337—436", description: "从前燕进入河北，到后燕、西燕竞争及南燕、北燕分立。各燕分别列示，北燕的高云、冯氏也不能混作同一慕容王朝。",
     steps: [
-      step("former-yan-founded", 337, 327, "慕容皝称燕王", "慕容皝在辽西称燕王，前燕进入新的建国阶段。龙城是后来341年迁入的都城，本步只以它提示辽西区域；327年底图早于称王十年，不代表337年的势力范围。", ["jin-former-yan-founded"], [point.longcheng()], [s.yan], "political", [[117, 39], [123, 44]]),
+      step("former-yan-founded", 337, 327, "慕容皝称燕王", "337年慕容皝在棘城称燕王。图上以龙城提示辽西区域。《通鉴》记341年始筑龙城、342年十月迁入，此后燕廷再南迁蓟、邺。底图展示327年的格局。", ["jin-former-yan-founded"], [point.longcheng()], [s.yan, s.yanCity, s.yanMove], "political", [[117, 39], [123, 44]]),
       step("yan-takes-ye", 352, 366, "前燕攻取邺，进入中原", "后赵崩解后，前燕击败冉闵、攻取邺，慕容儁同年称帝。河北主要地区转入前燕，其政治重心逐步南移；366年底图比本次战事晚十四年。", ["jin-yan-takes-ye", "jin-ran-wei"], [point.ye()], [s.yanJun, s.shiHu], "campaign", [[111, 34], [118, 40]]),
+      step("ke-regency", 365, 366, "慕容恪辅政，前燕取得洛阳", "慕容暐继位时年幼，慕容恪从邺城协调军政，365年取得洛阳。两个地点标出朝廷与新取得的城池，底图取次年格局。", ["jin-yan-regency"], [point.ye(), point.luoyang()], [s.yanLater], "political", [[110, 33], [117, 38]]),
       step("former-yan-ends", 370, 366, "前秦攻取邺，前燕结束", "前秦军攻入邺，慕容暐投降，前燕政权结束。此处只标攻取目标，不复原未经核实的完整行军道路；366年背景仍保留前燕，不能当作370年战后的疆域。", ["jin-qin-conquers-yan"], [point.ye()], [s.qinRise, s.yanLater], "campaign", [[110, 34], [117, 39]]),
       step("yan-restorations", 384, 395, "前秦瓦解，后燕与西燕各自兴起", "前燕370年被前秦攻灭；淝水战后，慕容垂在河北复燕，关中的慕容诸部另起形成西燕。两支势力相互竞争，不能合为一国。中山提示后燕后来政治中心，不代表384年的起兵地点；背景为395年。", ["jin-qin-fragments"], [point.changan(), node("zhongshan", "中山一带", [114.99, 38.52], "jin-zhongshan", "后燕后来的政治中心，不代表384年起兵地点。")], [s.yanLater, s.fei, s.murong], "political", [[105, 32], [119, 41]]),
+      step("zhai-wei-ends", 392, 394, "后燕渡河，翟魏失滑台", "丁零翟氏以滑台为中心。392年慕容垂渡河，翟钊败后投奔西燕。滑台与长子分别标示原据点与所投政权的都城；背景采用两年后的394年格局。", ["jin-zhai-wei-falls"], [point.huatai(), point.changzi()], [s.huatai, s.murong], "political", [[110, 33], [117, 38]]),
       step("western-yan-ends", 394, 394, "后燕攻取长子，西燕结束", "慕容垂调兵进入上党，击败慕容永并攻破长子，结束西燕。此处只标攻取目标，不推定完整进军道路；394年完整阶段图展示灭西燕后的格局，长子所在上党归后燕；青兖冬季争夺另列，不把全年理解为稳定不变的疆界。", ["jin-later-yan-conquers-western-yan"], [point.changzi()], [s.murong], "campaign", [[110, 34], [116, 39]]),
       step("canhebei-turn", 395, 395, "参合陂战败，燕魏力量转折", "慕容宝率军北进后撤退，拓跋珪追击并在参合陂附近袭击燕营，后燕损失重大。战区坐标存在争议，只作区域示意；不据本节点复原撤军和追击的实际道路。", ["jin-canhebei"], [point.canhebei()], [s.weiRise, s.murong], "campaign", [[109, 37], [116, 43]]),
       step("southern-yan-founded", 398, 395, "失去河北后，南燕另建中心", "后燕在北魏压力下失去河北，慕容德离开邺，在滑台称燕王，随后进入山东，以广固为都。滑台与广固表示先后政治中心，不把迁移画成未经核实的道路；395年背景早于南燕建政。", ["jin-southern-yan-founded"], [point.huatai(), point.guanggu()], [s.southernYan, s.weiRise], "political", [[112, 33], [121, 39]]),
@@ -187,7 +190,7 @@ export const jinSixteenNarratives: MapNarrativeSequence[] = [
     id: "three-qins", title: "三秦 · 关中与陇右的兴亡", period: "351—431", description: "前秦、后秦、西秦分别建立、竞争与结束。三秦并非连续相承的同一王朝，西秦的独立统治还经历400—409年的中断。",
     steps: [
       step("former-qin-founded", 351, 366, "苻健入主长安，前秦建立", "后赵瓦解后，苻健进入关中，在长安建立秦政权，351年称天王，次年称帝。366年背景比建政晚十五年，只供认识关中位置和后来并立格局。", ["jin-former-qin-founded"], [point.changan()], [s.qinEarly], "political", [[105, 32], [113, 38]]),
-      step("fu-jian-rules", 357, 366, "苻坚掌权，重整前秦", "苻坚取代苻生，以天王身份执政，任用王猛等整顿吏治和军政。兼并能力来自持续经营，不能只由淝水战败倒推其统治；背景仍为366年。", ["jin-fu-jian-rules"], [point.changan()], [s.qinRise], "political", [[105, 32], [113, 38]]),
+      step("fu-jian-rules", 357, 366, "苻坚掌权，重整前秦", "苻坚取代苻生，以天王身份执政。吕婆楼引荐的王猛整顿京畿、惩治权贵，并参与农桑、学校与军事。背景为366年。", ["jin-fu-jian-rules", "jin-wang-meng-reforms"], [point.changan()], [s.qinRise], "political", [[105, 32], [113, 38]]),
       ...qinFei.steps.filter(item => ["conquer-yan", "liang-and-dai", "fei-river", "fragmentation"].includes(item.id)),
       step("western-qin-founded", 385, 395, "乞伏氏另建西秦", "前秦控制松动后，乞伏国仁在陇右统合部众、建立西秦。节点只提示陇右区域，初建中心为勇士川，不把后来都城枹罕当作385年建政地点；395年底图比初建晚十年。", ["jin-western-qin-founded"], [node("longyou", "陇右一带", [104.05, 35.82], undefined, "陇右区域参照，不表示勇士川古城的精确位置。")], [s.westernQin], "political", [[101, 32], [109, 38]]),
       step("former-qin-ends", 394, 394, "前秦残部败亡，三秦竞争改局", "苻坚385年被杀后，前秦余部仍在关陇延续。394年苻登败于后秦，苻崇继位后又被西秦击败，前秦最终结束。节点仅提示关陇竞争区域，394年完整阶段图展示本年灭亡后的格局，前秦不再涂色；上邽姜乳据点与青兖争夺区分别说明。", ["jin-former-qin-falls"], [point.changan(), node("longyou", "陇右一带", [104.05, 35.82], undefined, "关陇竞争区域的参照，不复原苻登、苻崇各次战场。")], [s.qinEnd, s.yaoXing, s.westernQin], "political", [[101, 32], [113, 38]]),
@@ -196,12 +199,19 @@ export const jinSixteenNarratives: MapNarrativeSequence[] = [
       step("western-qin-ends", 431, 431, "西秦降夏，三秦全部退场", "乞伏暮末退保南安，受赫连定围攻后出降，西秦灭亡。三秦至此均已结束，但最后灭西秦的是夏军；夏国随后才因赫连定被吐谷浑俘获而终结。431年重建图取两国结束后的状态；战后陇右未考定区域留白。", ["jin-western-qin-xia-fall"], [node("nanan", "南安／陇右", [104.8, 34.9], "jin-nanan")], [s.westernQin, s.weiUnification], "political", [[101, 32], [109, 38]]),
     ],
   },
-  { ...zhaos, title: "二赵 · 从刘渊建汉到后赵崩解", period: "304—351", steps: [foundations.steps[0], ...zhaos.steps] },
   {
-    id: "cheng-han-rise-fall", title: "一成 · 成汉在巴蜀的兴亡", period: "304—347", description: "李雄以流民军事力量在成都立国，国号起初为成，338年李寿改号汉，史家合称成汉。沿成都看这一个传统十六国政权的兴亡。",
+    ...zhaos, title: "二赵 · 从刘渊建汉到后赵崩解", period: "304—351",
+    steps: [
+      foundations.steps[0], ...zhaos.steps,
+      step("xiangguo-relief", 351, 347, "石祗守襄国，冉魏围城失利", "冉闵由邺进围襄国，石琨、姚襄等军赶来救援。当年石祗为部将刘显所杀，邺与襄国之间的战争仍在继续。两点标示城邑，347年底图展示战前格局。", ["jin-xiangguo-siege", "jin-zhao-collapse"], [point.ye(), point.xiangguo()], [s.shiHu, s.yanJun], "campaign", [[112, 34], [117, 39]]),
+    ],
+  },
+  {
+    id: "cheng-han-rise-fall", title: "一成 · 成汉在巴蜀的兴亡", period: "304—347", description: "李雄以流民军事力量在成都立国，国号起初为大成，通常简称成，338年李寿改号汉，史家合称成汉。沿成都看这一个传统十六国政权的兴亡。",
     steps: [
       foundations.steps[1],
-      step("li-xiong-emperor", 306, 327, "李雄称帝，国号成", "李雄304年称成都王，306年进一步称帝，国号成。称王与称帝是先后两个节点，不应合写为同年发生；327年背景呈现的是建政二十余年后的并立格局。", ["jin-cheng-founded"], [point.chengdu()], [s.cheng], "political", [[101, 28], [108, 34]]),
+      step("li-xiong-emperor", 306, 327, "李雄称帝，国号大成", "李雄304年称成都王，306年称帝，国号大成，通常简称成。称王与称帝是先后两个节点，不应合写为同年发生；327年背景呈现的是建政二十余年后的并立格局。", ["jin-cheng-founded"], [point.chengdu()], [s.cheng], "political", [[101, 28], [108, 34]]),
+      step("cheng-succession", 338, 327, "李班、李期之后，李寿入成都", "334年李雄去世，其侄李班被杀，李期继位。338年李寿夺位、改国号为汉。王室更替发生在成都，底图采用此前的327年格局。", ["jin-cheng-succession"], [point.chengdu()], [s.cheng], "political", [[101, 28], [108, 34]]),
       step("cheng-han-ends", 347, 347, "成都被攻破，成汉结束", "成汉内部政局不稳，桓温率晋军从荆州入蜀，攻破成都后李势出降，成汉结束。只标成都这一终局节点；347年阶段图补齐成汉结束后的东晋与北方格局，疆域接界仍为概括推定。", ["jin-huan-conquers-cheng"], [point.chengdu()], [s.cheng, s.huan], "campaign", [[101, 28], [108, 34]]),
     ],
   },
@@ -234,6 +244,7 @@ const westernJinNarratives: MapNarrativeSequence[] = [
       step("palace-coup", 291, 281, "宫廷政变，宗王军力进入中枢", "贾后借楚王司马玮等人的力量清除杨骏，司马亮、司马玮随后也被杀。权力争夺集中在洛阳，本步只标都城，不将宗王封号画成独立国界；281年背景是内乱前的统一格局。", ["jin-jia-coup"], [point.luoyang()], [s.hui, s.empress], "political", [[110, 33], [115, 37]]),
       step("jia-falls", 300, 281, "贾后被废，司马伦控制朝廷", "太子司马遹遇害后，赵王司马伦以讨贾后为名夺权，贾后被废杀。此处标的是洛阳朝廷的权力变化，不是太子遇害地点；291年至300年之间也不能视为持续不断的会战。背景仍为281年。", ["jin-jia-falls"], [point.luoyang()], [s.hui, s.empress], "political", [[110, 33], [115, 37]]),
       step("princes-mobilize", 301, 281, "篡位引发起兵，地方军队争夺朝廷", "司马伦篡位后，齐王司马冏起兵，成都王司马颖、河间王司马颙等响应。洛阳、邺、关中分别提示朝廷与宗王军事据点；司马伦败亡、惠帝复位，宗王间的争权仍未结束。这些节点不连成同一支军队的路线，背景为281年。", ["jin-princes-war"], [point.luoyang(), point.ye(), point.changan()], [s.hui], "political", [[107, 32], [117, 38]]),
+      step("luoyang-besieged", 303, 304, "从讨司马冏到洛阳被围", "302年长沙王司马乂奉惠帝攻杀齐王司马冏。303年司马颖、司马颙发兵围洛阳，司马乂在城中守了数月。304年初司马越与殿中诸将拘乂，张方将其杀害。地图标出争夺的都城，背景为304年。", ["jin-princes-war"], [point.luoyang()], [s.hui], "political", [[110, 33], [115, 37]]),
       step("emperor-displaced", 304, 304, "惠帝辗转邺、洛阳与长安", "争战中，惠帝先落入司马颖控制，随后回洛阳，又被张方挟往长安。节点按这一先后排列，只说明皇帝所在与权力重心的变化，不复原道路。304年阶段图展示同期大势，不能用其中的晋色块判断各宗王的实际控制范围。", ["jin-princes-war"], [point.ye(), point.luoyang(), point.changan()], [s.hui], "political", [[107, 32], [117, 38]]),
       step("return-to-luoyang", 306, 304, "惠帝返回洛阳，内乱留下衰弱的晋廷", "东海王司马越一方取得优势，惠帝从长安返回洛阳。宗王大战告一段落，朝廷与地方秩序却已严重受损，不能把迎还皇帝等同于恢复统一控制。背景为304年参考图，不代表306年的疆界。", ["jin-princes-war"], [point.changan(), point.luoyang()], [s.hui], "political", [[107, 32], [115, 37]]),
     ],

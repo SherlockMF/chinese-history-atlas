@@ -65,6 +65,6 @@ export const zhongshanCampaign: Narrative = {
   sources: [
     { id: "weishu-2", title: "《魏书》卷2 · 皇始、天兴年间", url: "https://zh.wikisource.org/zh-hans/魏書/卷2", note: "用于虔战死、三城部署、柏肆、和议反复、义台及397中山平、398入邺、直道行台迁民与定都称帝。本纪人名多用后改元姓，正文以拓跋称早期人物。被迁人口记数与通鉴不同，正文不拼合数字。" },
     { id: "tongjian-108", title: "《资治通鉴》卷108 · 395—396年", url: "https://zh.wikisource.org/zh-hans/資治通鑑/卷108", note: "慕容垂最后出征、三万余家、参合陂祭亡、病退与四月卒。病发与哀痛依编年史叙述，不作医学诊断；未将平城之败写成拓跋珪击退慕容垂。" },
-    { id: "tongjian-109", title: "《资治通鉴》卷109 · 397年中山攻守", url: "https://zh.wikisource.org/zh-hans/資治通鑑/卷109", note: "信都久攻、柏肆夜袭、城内争议、王建阻夜入、巢车招降与参合陂恐惧。中山失守不是后燕立即灭亡；原稿战国中山都城地望的插话未在本篇展开。" },
+    { id: "tongjian-109", title: "《资治通鉴》卷109 · 397年中山攻守", url: "https://zh.wikisource.org/zh-hans/資治通鑑/卷109", note: "信都久攻、柏肆夜袭、城内争议、王建阻夜入、巢车招降与参合陂恐惧。中山失守不是后燕立即灭亡。" },
   ],
 };

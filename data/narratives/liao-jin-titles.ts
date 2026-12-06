@@ -50,7 +50,7 @@ export const liaoJinTitles: Narrative = {
           "end": 56
         }
       ],
-      "interpretation": "辽金本纪记双方直斥名号，不载粗口对骂；往复书信的文字与转译过程不可由节目对白还原。"
+      "interpretation": "辽金本纪记双方直斥名号，不载粗口对骂；双方往复书信如何措辞、怎样转译，仍须比勘所存文书。"
     },
     {
       "id": "titles-and-brothers",

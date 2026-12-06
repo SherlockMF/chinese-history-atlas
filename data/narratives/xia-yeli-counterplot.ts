@@ -47,7 +47,7 @@ export const xiaYeliCounterplot: Narrative = {
           "end": 108
         }
       ],
-      "interpretation": "王松按史料校王嵩，音频候选仍未回听；庭中试刑据东都61，不采拍桌诬通、后堂疗伤、旁人误会等未核对白。末段为编辑解读。"
+      "interpretation": "史籍记其名为王嵩。庭中试刑据东都61，不采拍桌诬通、后堂疗伤、旁人误会等未核对白。末段为编辑解读。"
     },
     {
       "id": "letter",
@@ -151,7 +151,7 @@ export const xiaYeliCounterplot: Narrative = {
           "end": 102
         }
       ],
-      "interpretation": "日期与原因有实质异说，正文明确争议不把清年次作定论；不把节目宫廷转场断为元昊确认被骗。末段为编辑解读。"
+      "interpretation": "日期与原因有实质异说，正文明确争议不把清年次作定论。元昊是否察觉受骗，也缺少直接记载。末段为编辑解读。"
     }
   ],
   "sources": [

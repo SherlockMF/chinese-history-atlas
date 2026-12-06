@@ -77,7 +77,7 @@ export const xiaYuanhaoFounding: Narrative = {
           "end": 26
         }
       ],
-      "interpretation": "宋史与清代辑史系年有差异，不能将不同征讨合成一役。河战按清辑所记呈现；结拜、歃血没有已核原文。地点误写及音频候选仍待回听。"
+      "interpretation": "宋史与清代辑史系年有差异，不能将不同征讨合成一役。河战按清辑所记呈现；结拜、歃血没有已核原文。"
     },
     {
       "id": "name-hair",

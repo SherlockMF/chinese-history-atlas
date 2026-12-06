@@ -100,7 +100,7 @@ export const xiaTombsDescendantMemory: Narrative = {
           "end": 139
         }
       ],
-      "interpretation": "逐字稿未具名的四川李氏支系及康熙绝嗣说，尚缺对应证据。明正宣慰使司是另一项可核承袭记录，不能用来确认该支系或其夏皇族祖源。"
+      "interpretation": "四川李氏支系的具体人名与世系尚待查证，其后人是否在康熙年间绝嗣也缺少文献依据。明正宣慰使司是另一项可核承袭记录，不能用来确认该支系或其夏皇族祖源。"
     },
     {
       "id": "name-and-script",

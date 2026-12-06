@@ -17,13 +17,21 @@ export type NarrativeSource = {
   note: string;
 };
 
+export type NarrativeTranscriptRef = {
+  file: string;
+  start: number;
+  end: number;
+  unit?: "seconds";
+  label?: string;
+};
+
 export type NarrativeSection = {
   id: string;
   title: string;
   mode: "history" | "literary-tradition";
   paragraphs: string[];
   sourceIds: string[];
-  transcripts: { file: string; start: number; end: number }[];
+  transcripts: NarrativeTranscriptRef[];
   interpretation?: string;
   poem?: {
     title: string;
@@ -37,4 +45,5 @@ export type Narrative = NarrativeSummary & {
   lead: string;
   sections: NarrativeSection[];
   sources: NarrativeSource[];
+  relatedStorySlugs?: string[];
 };

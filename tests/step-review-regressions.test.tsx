@@ -1,5 +1,5 @@
 import { fireEvent, render, screen } from "@testing-library/react";
-import { describe, expect, it, vi } from "vitest";
+import { describe, expect, it } from "vitest";
 import { seedData } from "@/data/seed";
 import { northernQiZhouSuiConfig } from "@/data/series/northern-qi-zhou-sui/config";
 import { HomePageContent } from "@/features/home/home-page-content";
@@ -30,20 +30,13 @@ describe("multi-series review regressions", () => {
     expect(errors).toContain(`event:${event.id}:year-out-of-range`);
     expect(errors).toContain(`event:${event.id}:person:missing:missing`);
   });
-  it("caps long source tooltips to the available space and allows scrolling", () => {
-    vi.stubGlobal("innerWidth", 390);
-    vi.stubGlobal("innerHeight", 844);
+  it("shows the concise source category on focus without exposing internal references", () => {
     render(<SourceMarker entity={yang} />);
-    const marker = screen.getByRole("note");
+    const marker = screen.getByRole("note", { name: "专题主线、史料扩展" });
+    fireEvent.focus(marker);
     const tooltip = screen.getByRole("tooltip", { hidden: true });
-    vi.spyOn(marker.parentElement!, "getBoundingClientRect").mockReturnValue({ left: 180, right: 204, top: 410, bottom: 434, width: 24, height: 24, x: 180, y: 410, toJSON: () => ({}) });
-    Object.defineProperty(tooltip, "offsetHeight", { value: 900 });
-    fireEvent.pointerEnter(marker.parentElement!);
-    expect(Number.parseFloat(tooltip.style.maxHeight)).toBeLessThanOrEqual(386);
-    expect(tooltip).toHaveClass("overflow-y-auto");
-    expect(tooltip).not.toHaveClass("pointer-events-none");
-    expect(tooltip).toHaveAttribute("tabindex", "0");
-    vi.unstubAllGlobals();
-    vi.restoreAllMocks();
+    expect(tooltip).toHaveTextContent(marker.getAttribute("aria-label")!);
+    expect(tooltip).not.toHaveTextContent(/第.+集|逐字稿|P\d{3}/);
+    expect(tooltip).not.toHaveAttribute("tabindex");
   });
 });

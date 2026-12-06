@@ -94,7 +94,7 @@ export const zhouXuanEmperor: Narrative = {
     },
   ],
   sources: [
-    { id: "zhoushu-7", title: "《周书》卷7·宣帝纪", url: "https://zh.wikisource.org/zh-hans/周書/卷07", note: "核立储、578年即位、579年传位改元、580年五后与病逝，以及按月记录太子言行、禁酒责打、天台礼仪。原稿所称日常行为规范不是此处所见文书名；一日三饮、所有行为的单一心理原因及纵欲致死均不据此断定。" },
+    { id: "zhoushu-7", title: "《周书》卷7·宣帝纪", url: "https://zh.wikisource.org/zh-hans/周書/卷07", note: "核立储、578年即位、579年传位改元、580年五后与病逝，以及按月记录太子言行、禁酒责打、天台礼仪。一日三饮、所有行为的单一心理原因及纵欲致死均不据此断定。" },
     { id: "zhoushu-8", title: "《周书》卷8·静帝纪", url: "https://zh.wikisource.org/zh-hans/周書/卷08", note: "核静帝初名衍后改阐、生于573年、579年受禅与居正阳宫；传位后宣帝仍掌政。按传统虚岁表达受位年龄，避免误作七周岁。" },
     { id: "zhoushu-9", title: "《周书》卷9·皇后传", url: "https://zh.wikisource.org/zh-hans/周書/卷09", note: "分别核杨丽华、朱满月、陈月仪、元乐尚、尉迟炽繁的身份与册号变化，尉迟氏遭强迫的原文及独孤氏救杨后的记载；尉迟氏姓名采用本传‘炽繁’，《北史》作‘繁炽’。" },
     { id: "zhoushu-12", title: "《周书》卷12·齐炀王宪", url: "https://zh.wikisource.org/zh-hans/周書/卷12", note: "核宇文宪战功、宣帝猜忌、于智告谋、单独召入与被杀，区分齐王一系受害与宇文氏全族仍有其他成员。" },

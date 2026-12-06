@@ -387,7 +387,7 @@ describe("MapEventMarkers", () => {
     );
     expect(
       within(dialog).getAllByRole("note", {
-        name: "第04集主线、史料扩展",
+        name: "专题主线、史料扩展",
       }),
     ).toHaveLength(2);
     expect(onSelect).toHaveBeenCalledWith("liao-aids-later-jin");
@@ -395,7 +395,7 @@ describe("MapEventMarkers", () => {
     await user.tab({ shift: true });
     expect(
       within(dialog).getAllByRole("note", {
-        name: "第04集主线、史料扩展",
+        name: "专题主线、史料扩展",
       })[1],
     ).toHaveFocus();
     await user.tab();

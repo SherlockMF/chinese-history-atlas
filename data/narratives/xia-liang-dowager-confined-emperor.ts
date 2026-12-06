@@ -52,7 +52,7 @@ export const xiaLiangDowagerConfinedEmperor: Narrative = {
           "end": 115
         }
       ],
-      "interpretation": "陝右大震校字，音频闪耀候选未回听。清22具体乙埋统行动，不证明梁太后亲在庆州；西蕃牵制据清辑且与宋本传九日退分明。末句编辑解读。"
+      "interpretation": "史文作“陝右大震”。清22具体乙埋统行动，不证明梁太后亲在庆州；西蕃牵制据清辑且与宋本传九日退分明。末句编辑解读。"
     },
     {
       "id": "wall-insult",

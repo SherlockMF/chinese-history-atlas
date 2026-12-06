@@ -74,12 +74,12 @@ describe("SourceMarker", () => {
     );
 
     const marker = screen.getByLabelText(
-      "第04集主线、史料扩展、存在异说",
+      "专题主线、史料扩展、存在异说",
     );
 
     expect(marker).toBeVisible();
     expect(marker).toHaveAttribute("tabindex", "0");
-    expect(screen.getByText("¹ 六集主线 · ² 史料扩展 · ³ 存在异说")).toBeVisible();
+    expect(screen.getByText("¹ 专题主线 · ² 史料扩展 · ³ 存在异说")).toBeVisible();
   });
 
   it("keeps the default marker suitable for light surfaces", () => {
@@ -90,13 +90,13 @@ describe("SourceMarker", () => {
       />,
     );
 
-    expect(screen.getByLabelText("第04集主线、史料扩展")).toHaveClass(
+    expect(screen.getByLabelText("专题主线、史料扩展")).toHaveClass(
       "text-cinnabar",
       "focus-visible:ring-cinnabar",
       "focus-visible:ring-offset-paper",
     );
     expect(
-      screen.getByText("¹ 六集主线 · ² 史料扩展 · ³ 存在异说"),
+      screen.getByText("¹ 专题主线 · ² 史料扩展 · ³ 存在异说"),
     ).toHaveClass("text-ink/75");
   });
 
@@ -109,13 +109,13 @@ describe("SourceMarker", () => {
       />,
     );
 
-    expect(screen.getByLabelText("第04集主线、史料扩展")).toHaveClass(
+    expect(screen.getByLabelText("专题主线、史料扩展")).toHaveClass(
       "text-paper",
       "focus-visible:ring-paper",
       "focus-visible:ring-offset-ink",
     );
     expect(
-      screen.getByText("¹ 六集主线 · ² 史料扩展 · ³ 存在异说"),
+      screen.getByText("¹ 专题主线 · ² 史料扩展 · ³ 存在异说"),
     ).toHaveClass("text-paper");
   });
 
@@ -133,12 +133,12 @@ describe("SourceMarker", () => {
         </div>,
       );
 
-      const marker = screen.getByLabelText("第04集主线、史料扩展");
+      const marker = screen.getByLabelText("专题主线、史料扩展");
       const tooltip = screen.getByRole("tooltip", { hidden: true });
       const wrapper = marker.parentElement;
 
       expect(wrapper).toContainElement(tooltip);
-      expect(tooltip).toHaveTextContent("第04集主线、史料扩展");
+      expect(tooltip).toHaveTextContent("专题主线、史料扩展");
       expect(tooltip).toHaveAttribute("aria-hidden", "true");
       expect(tooltip).toHaveAttribute("id");
       expect(marker).toHaveAttribute("aria-controls", tooltip.id);
@@ -186,7 +186,7 @@ describe("SourceMarker", () => {
       );
 
       const marker = screen.getByRole("note", {
-        name: "第04集主线、史料扩展",
+        name: "专题主线、史料扩展",
       });
       const wrapper = marker.parentElement!;
       const tooltip = screen.getByRole("tooltip", { hidden: true });

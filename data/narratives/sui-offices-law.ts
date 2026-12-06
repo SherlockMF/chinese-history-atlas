@@ -91,7 +91,7 @@ export const suiOfficesLaw: Narrative = {
     },
   ],
   sources: [
-    { id: "sui-27", title: "《隋书》卷27·百官志中", url: "https://zh.wikisource.org/zh-hans/隋書/卷27", note: "末段记宇文泰命卢辩建六官、西魏恭帝三年行制及周末更名；不把诸职推诿、完全没有分工等节目概括当成明确记录。" },
+    { id: "sui-27", title: "《隋书》卷27·百官志中", url: "https://zh.wikisource.org/zh-hans/隋書/卷27", note: "末段记宇文泰命卢辩建六官、西魏恭帝三年行制及周末更名。" },
     { id: "sui-28", title: "《隋书》卷28·百官志下", url: "https://zh.wikisource.org/zh-hans/隋書/卷28", note: "五省、三师三公、尚书六曹及属司；开皇三年罢郡、吏部任地方品官；该志民部写作户部的避讳问题另据通典说明。" },
     { id: "tongdian-23", title: "《通典》卷23·职官五", url: "https://zh.wikisource.org/zh-hans/通典/卷023", note: "度支与民部沿革，明确583年改名及唐修隋志避民字；礼部、兵部兼取北周官名与前代职掌。所列唐代详细职责不整体前移到隋。" },
     { id: "sui-46", title: "《隋书》卷46·杨尚希传", url: "https://zh.wikisource.org/zh-hans/隋書/卷46", note: "民少官多、十羊九牧及存要去闲、并小为大的上表；不仅有财政成本，也有人才不足的顾虑。" },
@@ -100,6 +100,6 @@ export const suiOfficesLaw: Narrative = {
     { id: "sui-1", title: "《隋书》卷1·高祖纪上", url: "https://zh.wikisource.org/zh-hans/隋書/卷01", note: "583年十一月罢天下诸郡，当年苏威任民部尚书，校正把裁郡集中在590年的说法。" },
     { id: "sui-2", title: "《隋书》卷2·高祖纪下", url: "https://zh.wikisource.org/zh-hans/隋書/卷02", note: "590年五月军人属州县、垦田籍帐同民、军府统领依旧；592年八月死罪大理覆治。保留制度时间顺序。" },
     { id: "tongjian-176", title: "《资治通鉴》卷176", url: "https://zh.wikisource.org/zh-hans/資治通鑑/卷176", note: "585年编入大索貌阅、析籍与输籍法；新附164万余口是增加登记，不是全国人口总数。" },
-    { id: "sui-25", title: "《隋书》卷25·刑法志", url: "https://zh.wikisource.org/zh-hans/隋書/卷25", note: "周末刑书反复、杨坚辅政宽典、581五刑及连坐范围、583再修五百条、586孥戮变化、592覆治与595三奏；另核李君才、赵绰来旷故事，展示律文与实践的差距。宫刑废除的时点、汉刑制完整沿革及现代审级比较不凭节目推定。" },
+    { id: "sui-25", title: "《隋书》卷25·刑法志", url: "https://zh.wikisource.org/zh-hans/隋書/卷25", note: "周末刑书反复、杨坚辅政宽典、581五刑及连坐范围、583再修五百条、586孥戮变化、592覆治与595三奏；另核李君才、赵绰来旷故事，展示律文与实践的差距。宫刑废除的时点、汉刑制完整沿革，须另据法制史文献考证。" },
   ],
 };

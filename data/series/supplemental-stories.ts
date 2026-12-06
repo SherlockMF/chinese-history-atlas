@@ -66,7 +66,7 @@ export const supplementalStories: SeriesStory[] = [
     layout: "network", diagramLabel: "王室、寺院与学问的关系", diagramNote: "关系示意。国王出家有具体个案，不能据此推出每位皇帝都自愿退位或寺院直接统治国家。",
     nodes: [
       { id: "court", label: "王室与信仰", caption: "护持 · 权威", title: "王室为什么与佛教如此紧密", description: "南诏、大理时期佛教兴盛，王室护持佛教，宗教活动也参与王权的表达。佛教图像、经卷与寺院，是理解这一联系的实物和文献线索。不过，段氏、高氏之间的权力变化仍有政治背景，不能全部化约成宗教故事。", sourceIds: ["dali-neac", "dali-history"], position: [50, 26] },
-      { id: "learning", label: "释儒与学问", caption: "儒释合流", title: "僧人与儒学并非两个隔绝世界", description: "大理地区出现儒释合流的“释儒”现象。僧人所掌握的知识、文化声望与政治生活存在联系，不能套用今天宗教教育和普通教育完全分开的框架。逐字稿进一步谈到选官，但目前材料不足以复原一套全国统一、人人必须先出家的考试程序，因此不把这类推演画成制度事实。", sourceIds: ["dali-neac"], position: [25, 72] },
+      { id: "learning", label: "释儒与学问", caption: "儒释合流", title: "僧人与儒学并非两个隔绝世界", description: "大理地区出现儒释合流的“释儒”现象。僧人所掌握的知识、文化声望与政治生活存在联系，不能套用今天宗教教育和普通教育完全分开的框架。关于选官，目前材料只足以说明僧人与政治、教育的联系。", sourceIds: ["dali-neac"], position: [25, 72] },
       { id: "abdication", label: "退位与出家", caption: "个案 · 皇位交接", title: "出家也是政治生涯的一种结局", description: "大理国史中记有段氏君主避位、出家等个案，段正严之后由段正兴继位。读到这样的交接，应分别追问在位者、继承者和权臣的关系。寺院可以成为退位后的归处，却不能据此认定出家都是主动追求清净，也不能把后来的文学人物当作史料。", sourceIds: ["dali-history"], position: [75, 72] },
     ],
     transcripts: [{ file: "大理（下）_clean_v1.md", paragraphs: "P057–P063、P073–P088", line: 362 }],

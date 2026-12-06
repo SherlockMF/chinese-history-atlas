@@ -176,7 +176,7 @@ describe("PersonExplorer", () => {
 
   it.each([
     {
-      label: "第04集主线",
+      label: "专题主线",
       marker: "¹",
       provenance: {
         contentOrigin: "transcript-core",
@@ -192,12 +192,12 @@ describe("PersonExplorer", () => {
       },
     },
     {
-      label: "第04集主线、史料扩展",
+      label: "专题主线、史料扩展",
       marker: "¹²",
       provenance: { contentOrigin: "mixed", transcriptEpisodeIds: [4] },
     },
     {
-      label: "第04集主线、史料扩展、存在异说",
+      label: "专题主线、史料扩展、存在异说",
       marker: "¹²³",
       provenance: {
         contentOrigin: "mixed",
@@ -210,7 +210,7 @@ describe("PersonExplorer", () => {
 
     expect(screen.getByLabelText(label)).toHaveTextContent(marker);
     expect(screen.getByLabelText(label)).toHaveClass("text-paper");
-    expect(screen.queryByText("¹ 六集主线 · ² 史料扩展 · ³ 存在异说")).not.toBeInTheDocument();
+    expect(screen.queryByText("¹ 专题主线 · ² 史料扩展 · ³ 存在异说")).not.toBeInTheDocument();
     if (!("disputedNote" in provenance)) {
       expect(screen.queryByRole("note", { name: "异说" })).not.toBeInTheDocument();
     }

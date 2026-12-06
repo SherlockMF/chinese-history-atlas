@@ -20,8 +20,8 @@ test("北魏族源、力微、沙漠汗与文化连读，故事和诗文保留�
   await expect(page.locator("#birds")).toBeInViewport();
   await expect(page.locator("#message")).toContainText("矫害");
   await expect(page.locator("#axe")).toContainText("长子");
-  await page.getByText("原稿段落定位").click();
-  await expect(page.getByRole("region", { name: "原稿定位明细" })).toContainText("北魏01 · P088–P093");
+  await page.getByRole("link", { name: "阅读依据 ↓" }).click();
+  await expect(page.locator("#reading-sources li a").first()).toHaveAttribute("href", /^https?:\/\//);
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
   await page.screenshot({ path: `output/playwright/shamohan-${testInfo.project.name}.png` });
   await page.goto("/series/northern-wei/stories/wei-culture");
@@ -33,9 +33,9 @@ test("北魏族源、力微、沙漠汗与文化连读，故事和诗文保留�
   await page.getByRole("navigation", { name: "本篇目录" }).getByRole("link", { name: "一件小造像，把年号留在身边" }).click();
   await expect(page.locator("#votive-image")).toBeInViewport();
   await expect(page.locator("#votive-image")).toContainText("太平真君是北魏太武帝的年号");
-  await expect(page.getByRole("region", { name: "阅读依据" })).toContainText("不替原稿市场器物作鉴定");
-  await page.getByText("原稿段落定位").click();
-  await expect(page.getByRole("region", { name: "原稿定位明细" })).toContainText("北魏03 · P097–P098");
+  await expect(page.getByRole("region", { name: "阅读依据" })).toContainText("四足床形底座与供养铭文");
+  await page.getByRole("link", { name: "阅读依据 ↓" }).click();
+  await expect(page.locator("#reading-sources li a").first()).toHaveAttribute("href", /^https?:\/\//);
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
   await page.goto("/series/northern-wei/stories/shamohan");
   await page.getByRole("link", { name: /上一篇.*拓跋力微/ }).click();
@@ -43,7 +43,7 @@ test("北魏族源、力微、沙漠汗与文化连读，故事和诗文保留�
   await expect(page).toHaveURL(/\/stories\/xianbei-origins$/);
 });
 
-test("代国到平城八篇连续阅读，来源与原段定位均可展开", async ({ page }, testInfo) => {
+test("代国到平城八篇连续阅读，史书出处可查", async ({ page }, testInfo) => {
   test.setTimeout(60_000);
   const slugs = ["dai-kings", "dai-succession", "shiyijian", "dai-fall", "tuoba-gui-restoration", "canhe-slope", "zhongshan-campaign", "wei-name"];
   await page.goto("/series/northern-wei/stories/shamohan");
@@ -56,8 +56,8 @@ test("代国到平城八篇连续阅读，来源与原段定位均可展开", as
     await firstSection.click();
     await expect(page.locator(anchor!)).toBeInViewport();
     await expect(page.getByRole("region", { name: "阅读依据" })).toContainText("《");
-    await page.getByText("原稿段落定位").click();
-    await expect(page.getByRole("region", { name: "原稿定位明细" })).toContainText("北魏");
+    await page.getByRole("link", { name: "阅读依据 ↓" }).click();
+    await expect(page.locator("#reading-sources li a").first()).toHaveAttribute("href", /^https?:\/\//);
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
   }
   await page.emulateMedia({ reducedMotion: "reduce" });
@@ -87,8 +87,8 @@ test("宫廷与太武时代八篇连读，战事、诗词与史料分歧可定�
     await sectionLink.click();
     await expect(page.locator(anchor!)).toBeInViewport();
     await expect(page.getByRole("region", { name: "阅读依据" })).toContainText("《");
-    await page.getByText("原稿段落定位").click();
-    await expect(page.getByRole("region", { name: "原稿定位明细" })).toContainText("北魏");
+    await page.getByRole("link", { name: "阅读依据 ↓" }).click();
+    await expect(page.locator("#reading-sources li a").first()).toHaveAttribute("href", /^https?:\/\//);
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
   }
   await expect(page.locator("#regret")).toContainText("李宣城可哀");
@@ -117,8 +117,8 @@ test("宗爱至太和改革七篇连读，图解可进入长文与歌谣", async
     await link.click();
     await expect(page.locator(anchor!)).toBeInViewport();
     await expect(page.getByRole("region", { name: "阅读依据" })).toContainText("《");
-    await page.getByText("原稿段落定位").click();
-    await expect(page.getByRole("region", { name: "原稿定位明细" })).toContainText("北魏");
+    await page.getByRole("link", { name: "阅读依据 ↓" }).click();
+    await expect(page.locator("#reading-sources li a").first()).toHaveAttribute("href", /^https?:\/\//);
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
   }
   await page.getByRole("navigation", { name: "本篇目录" }).getByRole("link", { name: "李波小妹，为什么留在了歌里" }).click();
@@ -148,8 +148,8 @@ test("迁都至六镇六篇连读，图解节点进入各自长文", async ({ pa
     await link.click();
     await expect(page.locator(anchor!)).toBeInViewport();
     await expect(page.getByRole("region", { name: "阅读依据" })).toContainText("《");
-    await page.getByText("原稿段落定位").click();
-    await expect(page.getByRole("region", { name: "原稿定位明细" })).toContainText("北魏");
+    await page.getByRole("link", { name: "阅读依据 ↓" }).click();
+    await expect(page.locator("#reading-sources li a").first()).toHaveAttribute("href", /^https?:\/\//);
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
   }
   for (const slug of slugs.slice(0, -1).reverse()) {
@@ -183,8 +183,8 @@ test("两魏人物与三场战役连读，宫廷诗句保留版本说明", async
     await link.click();
     await expect(page.locator(anchor!)).toBeInViewport();
     await expect(page.getByRole("region", { name: "阅读依据" })).toContainText("《");
-    await page.getByText("原稿段落定位").click();
-    await expect(page.getByRole("region", { name: "原稿定位明细" })).toContainText("北齐");
+    await page.getByRole("link", { name: "阅读依据 ↓" }).click();
+    await expect(page.locator("#reading-sources li a").first()).toHaveAttribute("href", /^https?:\/\//);
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
   }
   await page.getByRole("navigation", { name: "本篇目录" }).getByRole("link", { name: "三拳之后，皇帝念起别人的诗" }).click();
@@ -210,8 +210,8 @@ test("北齐后期四篇连读，亡国诗与断弦诗分别署明", async ({ pa
     await link.click();
     await expect(page.locator(anchor!)).toBeInViewport();
     await expect(page.getByRole("region", { name: "阅读依据" })).toContainText("《");
-    await page.getByText("原稿段落定位").click();
-    await expect(page.getByRole("region", { name: "原稿定位明细" })).toContainText("北齐");
+    await page.getByRole("link", { name: "阅读依据 ↓" }).click();
+    await expect(page.locator("#reading-sources li a").first()).toHaveAttribute("href", /^https?:\/\//);
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
   }
   const poem = page.getByRole("figure", { name: "《北齐二首》其一" });
@@ -234,8 +234,8 @@ test("从朝代目录连续阅读、定位章节并打开来源", async ({ page 
   await page.getByRole("navigation", { name: "本篇目录" }).getByRole("link", { name: "皇帝一走，败局才扩大" }).click();
   await expect(page).toHaveURL(/#decision$/);
   await expect(page.locator("#decision")).toBeInViewport();
-  await page.getByText("原稿段落定位").click();
-  await expect(page.getByRole("region", { name: "原稿定位明细" })).toContainText("北周 · P027–P036");
+  await page.getByRole("link", { name: "阅读依据 ↓" }).click();
+  await expect(page.locator("#reading-sources li a").first()).toHaveAttribute("href", /^https?:\/\//);
   await page.getByRole("link", { name: /下一篇.*宇文赟/ }).click();
   await expect(page.getByRole("heading", { level: 1, name: "宇文赟：太子规矩与天元皇帝" })).toBeVisible();
   await page.getByRole("link", { name: /上一篇.*平阳城下/ }).click();
@@ -305,8 +305,8 @@ test("北魏三篇按河阴、反抗、分裂连续阅读", async ({ page }, tes
   await expect(page.locator("#successions")).toContainText("尔朱氏先立元晔与之对抗");
   await expect(page.locator("#two-courts")).toContainText("535年");
   await expect(page.locator("#two-courts")).toContainText("没有在这句中交代具体下毒者");
-  await page.getByText("原稿段落定位").click();
-  await expect(page.getByRole("region", { name: "原稿定位明细" })).toContainText("北魏06 · P140–P143");
+  await page.getByRole("link", { name: "阅读依据 ↓" }).click();
+  await expect(page.locator("#reading-sources li a").first()).toHaveAttribute("href", /^https?:\/\//);
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
   await page.screenshot({ path: `output/playwright/wei-split-${testInfo.project.name}.png` });
   await page.getByRole("link", { name: /上一篇.*元子攸/ }).click();
@@ -329,8 +329,8 @@ test("北周末至开皇九篇连读，制度、战事与外交诗文有可用�
     await firstSection.click();
     await expect(page.locator(anchor!)).toBeInViewport();
     await expect(page.getByRole("region", { name: "阅读依据" })).toContainText("《");
-    await page.getByText("原稿段落定位").click();
-    await expect(page.getByRole("region", { name: "原稿定位明细" })).toContainText("P");
+    await page.getByRole("link", { name: "阅读依据 ↓" }).click();
+    await expect(page.locator("#reading-sources li a").first()).toHaveAttribute("href", /^https?:\/\//);
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
     if (slug === "sui-offices-law") await expect(page.locator("#death-review")).toContainText("595");
     if (slug === "sui-turk-diplomacy") {
@@ -359,8 +359,8 @@ test("隋中十三篇连续阅读，宫廷与远征异说保留来源", async ({
     await entry.click();
     await expect(page.locator(anchor!)).toBeInViewport();
     await expect(page.getByRole("region", { name: "阅读依据" })).toContainText("《");
-    await page.getByText("原稿段落定位").click();
-    await expect(page.getByRole("region", { name: "原稿定位明细" })).toContainText("隋（中）");
+    await page.getByRole("link", { name: "阅读依据 ↓" }).click();
+    await expect(page.locator("#reading-sources li a").first()).toHaveAttribute("href", /^https?:\/\//);
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
     if (slug === "renshou-succession") await expect(page.locator("#accusation-in-617")).toContainText("不能独立证明");
     if (slug === "sui-canals-capital") await expect(page.locator("#yuan-locks")).toContainText("1293");
@@ -388,8 +388,8 @@ test("隋末九篇连续阅读，歌辞、战事与墓葬证据可定位", async
     await entry.click();
     await expect(page.locator(anchor!)).toBeInViewport();
     await expect(page.getByRole("region", { name: "阅读依据" })).toContainText("《");
-    await page.getByText("原稿段落定位").click();
-    await expect(page.getByRole("region", { name: "原稿定位明细" })).toContainText("隋（下）");
+    await page.getByRole("link", { name: "阅读依据 ↓" }).click();
+    await expect(page.locator("#reading-sources li a").first()).toHaveAttribute("href", /^https?:\/\//);
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
     if (slug === "wang-bo-song") {
       await expect(page.getByRole("figure")).toContainText("无向辽东浪死歌");
@@ -423,8 +423,8 @@ test("南朝刘裕五篇从人物入口连续阅读，诗词与史源可定位",
     await entry.click();
     await expect(page.locator(anchor!)).toBeInViewport();
     await expect(page.getByRole("region", { name: "阅读依据" })).toContainText("《");
-    await page.getByText("原稿段落定位").click();
-    await expect(page.getByRole("region", { name: "原稿定位明细" })).toContainText("南朝01");
+    await page.getByRole("link", { name: "阅读依据 ↓" }).click();
+    await expect(page.locator("#reading-sources li a").first()).toHaveAttribute("href", /^https?:\/\//);
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
     if (slug === "liu-yu-origins") {
       const poem = page.getByRole("figure", { name: "永遇乐·京口北固亭怀古", exact: true });
@@ -436,7 +436,7 @@ test("南朝刘裕五篇从人物入口连续阅读，诗词与史源可定位",
   }
 });
 
-test("刘宋后续五篇连续阅读，宫变纪年、联句与原稿可定位", async ({ page }, testInfo) => {
+test("刘宋后续五篇连续阅读，宫变纪年、联句与史书可定位", async ({ page }, testInfo) => {
   test.setTimeout(90_000);
   const slugs = ["liu-song-deposition", "liu-yilong-northern-campaigns", "liu-shao-coup", "liu-song-palace-violence", "liu-song-last-emperors"];
   await page.goto("/series/southern-dynasties/stories/liu-song-founding");
@@ -449,8 +449,8 @@ test("刘宋后续五篇连续阅读，宫变纪年、联句与原稿可定位",
     await entry.click();
     await expect(page.locator(anchor!)).toBeInViewport();
     await expect(page.getByRole("region", { name: "阅读依据" })).toContainText("《");
-    await page.getByText("原稿段落定位").click();
-    await expect(page.getByRole("region", { name: "原稿定位明细" })).toContainText("南朝02");
+    await page.getByRole("link", { name: "阅读依据 ↓" }).click();
+    await expect(page.locator("#reading-sources li a").first()).toHaveAttribute("href", /^https?:\/\//);
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
     if (slug === "liu-song-deposition") await expect(page.getByRole("figure")).toContainText("一旦失风水");
     if (slug === "liu-shao-coup") {
@@ -480,14 +480,13 @@ test("南齐五篇连续阅读，检籍、父子遗书与宫市歌谣可定位",
     await entry.click();
     await expect(page.locator(anchor!)).toBeInViewport();
     await expect(page.getByRole("region", { name: "阅读依据" })).toContainText("《");
-    await page.getByText("原稿段落定位").click();
-    await expect(page.getByRole("region", { name: "原稿定位明细" })).toContainText("南朝03");
+    await page.getByRole("link", { name: "阅读依据 ↓" }).click();
+    await expect(page.locator("#reading-sources li a").first()).toHaveAttribute("href", /^https?:\/\//);
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
     if (slug === "qi-household-registers") await expect(page.locator("#tang-uprising")).toContainText("486年正月");
     if (slug === "xiao-zixiang") await expect(page.locator("#the-letter")).toContainText("射堂");
     if (slug === "qi-succession-xiao-luan") {
       await expect(page.locator("#music-in-mourning")).toContainText("萧坦之");
-      await expect(page.getByRole("region", { name: "原稿定位明细" })).toContainText("P151");
       const poem = page.getByRole("figure", { name: "《修柏赋》节录", exact: true });
       await expect(poem).toContainText("柏树与群木不同");
       await poem.screenshot({ path: "output/playwright/xiubai-fu-" + testInfo.project.name + ".png", style: "header, nav { visibility: hidden; }" });
@@ -504,7 +503,7 @@ test("南齐五篇连续阅读，检籍、父子遗书与宫市歌谣可定位",
 });
 
 
-test("梁初至侯景六篇连续阅读，诗歌全文与原稿定位可用", async ({ page }, testInfo) => {
+test("梁初至侯景六篇连续阅读，诗歌全文与史书出处可查", async ({ page }, testInfo) => {
   test.setTimeout(90_000);
   const slugs = ["xiao-yan-rise", "liang-family-indulgence", "liang-government", "xiao-yan-poetry", "liang-emperor-buddhism", "hou-jing-defection"];
   await page.goto("/series/southern-dynasties/stories/donghun-xiao-yan");
@@ -517,8 +516,8 @@ test("梁初至侯景六篇连续阅读，诗歌全文与原稿定位可用", as
     await entry.click();
     await expect(page.locator(anchor!)).toBeInViewport();
     await expect(page.getByRole("region", { name: "阅读依据" })).toContainText("《");
-    await page.getByText("原稿段落定位").click();
-    await expect(page.getByRole("region", { name: "原稿定位明细" })).toContainText(slug === "hou-jing-defection" ? "南朝05" : "南朝04");
+    await page.getByRole("link", { name: "阅读依据 ↓" }).click();
+    await expect(page.locator("#reading-sources li a").first()).toHaveAttribute("href", /^https?:\/\//);
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
     if (slug === "xiao-yan-poetry") {
       const poem = page.getByRole("figure", { name: "河中之水歌", exact: true });
@@ -544,8 +543,8 @@ test("辽初五篇连续阅读，史源与白沟诗文可定位", async ({ page 
     await entry.click();
     await expect(page.locator(anchor!)).toBeInViewport();
     await expect(page.getByRole("region", { name: "阅读依据" })).toContainText("《");
-    await page.getByText("原稿段落定位").click();
-    await expect(page.getByRole("region", { name: "原稿定位明细" })).toContainText("辽01");
+    await page.getByRole("link", { name: "阅读依据 ↓" }).click();
+    await expect(page.locator("#reading-sources li a").first()).toHaveAttribute("href", /^https?:\/\//);
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
     if (slug === "liao-capital-scripts") {
       const poem = page.getByRole("figure", { name: "过白沟河", exact: true });
@@ -568,8 +567,8 @@ test("金中都开篇连读，迁都时序与吴山诗可定位", async ({ page 
   await page.getByRole("navigation", { name: "本篇目录" }).getByRole("link", { name: /把新都建起来的人/ }).click();
   await expect(page.locator("#builders")).toBeInViewport();
   await expect(page.getByRole("region", { name: "阅读依据" })).toContainText("《金史》");
-  await page.getByText("原稿段落定位").click();
-  await expect(page.getByRole("region", { name: "原稿定位明细" })).toContainText("金01");
+  await page.getByRole("link", { name: "阅读依据 ↓" }).click();
+  await expect(page.locator("#reading-sources li a").first()).toHaveAttribute("href", /^https?:\/\//);
   const poem = page.getByRole("figure", { name: "题临安湖山图诗（传）", exact: true });
   await expect(poem).toContainText("盍混同");
   await poem.screenshot({ path: "output/playwright/wushan-poem-" + testInfo.project.name + ".png", style: "header, nav { visibility: hidden; }" });

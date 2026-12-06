@@ -105,7 +105,7 @@ export const deguangBianjing: Narrative = {
           "end": 172
         }
       ],
-      "interpretation": "母后与儿子的反问作为《契丹国志》所载对话呈现，不当场景录音；羊马西楼之语属于阿保机时期，不与太宗母子对话合为一场。"
+      "interpretation": "母后与儿子的反问作为《契丹国志》所载对话呈现；羊马西楼之语属于阿保机时期，不与太宗母子对话合为一场。"
     },
     {
       "id": "liao-in-bianjing",
@@ -174,7 +174,7 @@ export const deguangBianjing: Narrative = {
       "id": "jiuwudai-81",
       "title": "《旧五代史》卷81 · 少帝纪",
       "url": "https://zh.wikisource.org/zh-hans/舊五代史/卷81",
-      "note": "“少帝，名重贵，高祖之从子也。考讳敬儒……高祖以帝为子”——石重贵为石敬瑭之侄、敬儒早亡后收养，纠正节目“儿子”表述的直据。"
+      "note": "“少帝，名重贵，高祖之从子也。考讳敬儒……高祖以帝为子”——石重贵为石敬瑭之侄、敬儒早亡后收养。"
     },
     {
       "id": "liao-4",

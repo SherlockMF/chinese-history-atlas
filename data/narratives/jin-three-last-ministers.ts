@@ -77,7 +77,7 @@ export const jinThreeLastMinisters: Narrative = {
           "end": 195
         }
       ],
-      "interpretation": "完颜猪儿姓名见本传，原音尚未回听。居民筑墙塞户、潜伏洞穴有记载，不能据此写成皇帝被短墙困住。白撒死于狱中饥饿，并非哀宗当场挥剑杀。"
+      "interpretation": "完颜猪儿姓名见本传。居民筑墙塞户、潜伏洞穴有记载，不能据此写成皇帝被短墙困住。白撒死于狱中饥饿，并非哀宗当场挥剑杀。"
     },
     {
       "id": "cui-coup",
@@ -166,7 +166,7 @@ export const jinThreeLastMinisters: Narrative = {
           "end": 195
         }
       ],
-      "interpretation": "人名据传文，不称已回听。评价为编辑解读；三峰诸主将败后先后死，非同场皆当场阵亡。"
+      "interpretation": "人名据传文。评价为编辑解读；三峰诸主将败后先后死，非同场皆当场阵亡。"
     },
     {
       "id": "guannu-coup",

@@ -19,7 +19,7 @@ test("moves from a sourced 936 timeline event to its person and dynasty map", as
   });
   await expect(yanyun).toBeVisible();
   await expect(
-    yanyun.getByRole("note", { name: "第04集主线、史料扩展" }),
+    yanyun.getByRole("note", { name: "专题主线、史料扩展" }),
   ).toBeVisible();
   await yanyun
     .getByRole("link", { name: "查看石敬瑭许割燕云十六州详情" })
@@ -29,7 +29,7 @@ test("moves from a sourced 936 timeline event to its person and dynasty map", as
     page.getByRole("heading", { name: "石敬瑭许割燕云十六州" }),
   ).toBeVisible();
   await expect(
-    page.getByRole("note", { name: "第04集主线、史料扩展" }).first(),
+    page.getByRole("note", { name: "专题主线、史料扩展" }).first(),
   ).toBeVisible();
   const bibliography = page.getByRole("region", { name: "参考书目" });
   await expect(
@@ -152,7 +152,7 @@ test("covers chronology boundaries and all four narrative filters", async ({ pag
   await expect(page.getByRole("heading", { name: "史料异说" })).toBeVisible();
   await expect(
     page.getByRole("note", {
-      name: "第02、03集主线、史料扩展、存在异说",
+      name: "专题主线、史料扩展、存在异说",
     }).first(),
   ).toBeVisible();
 
@@ -191,7 +191,7 @@ test("filters people by category and role and exposes map evidence", async ({ pa
     eventDialog.getByRole("link", { name: "石敬瑭许割燕云十六州" }),
   ).toBeVisible();
   await expect(
-    eventDialog.getByRole("note", { name: "第04集主线、史料扩展" }),
+    eventDialog.getByRole("note", { name: "专题主线、史料扩展" }),
   ).toBeVisible();
 });
 
@@ -237,9 +237,9 @@ test("keeps research notes secondary and distinguishes local AI evidence", async
   await page.goto("/notes");
   await expect(page.getByRole("heading", { name: "资料与校勘", level: 1 })).toBeVisible();
   await expect(
-    page.getByText("逐字稿不是史料原文，也不是已经核定的史实"),
+    page.getByText("哪些事有史可查，哪些地方仍有争议？"),
   ).toBeVisible();
-  await expect(page.getByRole("navigation", { name: "逐字稿分集索引" })).toBeVisible();
+  await expect(page.getByRole("navigation", { name: "资料笔记主题索引" })).toBeVisible();
   await expect(page.getByRole("heading", { name: "来源账本" })).toBeVisible();
 
   await page.goto("/explore/sixteen-prefectures-ceded?year=936");
@@ -338,7 +338,7 @@ test("map event markers stay projected and expose a bounded sourced popover", as
     "/explore/shi-jingtang-rebellion?year=936&event=shi-jingtang-rebellion",
   );
   await expect(
-    dialog.getByRole("note", { name: "第04集主线、史料扩展" }).first(),
+    dialog.getByRole("note", { name: "专题主线、史料扩展" }).first(),
   ).toBeVisible();
   const dialogBox = await dialog.boundingBox();
   const viewport = page.viewportSize();
@@ -439,7 +439,7 @@ test("map event dialog traps real keyboard focus and restores its trigger", asyn
   await expect(close).toBeFocused();
   await page.keyboard.press("Shift+Tab");
   await expect(
-    dialog.getByRole("note", { name: "第04集主线、史料扩展" }).last(),
+    dialog.getByRole("note", { name: "专题主线、史料扩展" }).last(),
   ).toBeFocused();
   await page.keyboard.press("Tab");
   await expect(close).toBeFocused();
@@ -577,7 +577,7 @@ test("map event modal is a top-level inert and accessible portal", async (
   await slider.evaluate((element) => (element as HTMLElement).focus());
   await expect(close).toBeFocused();
   const sourceMarker = taiyuanDialog
-    .getByRole("note", { name: "第04集主线、史料扩展" })
+    .getByRole("note", { name: "专题主线、史料扩展" })
     .first();
   await sourceMarker.focus();
   await expect(
@@ -590,7 +590,7 @@ test("map event modal is a top-level inert and accessible portal", async (
     "太原事件",
     "关闭太原事件",
     "石敬瑭起兵（太原）",
-    "第04集主线、史料扩展",
+    "专题主线、史料扩展",
   ]) {
     expect(
       axTree.nodes.some(
@@ -730,7 +730,7 @@ test("timeline source markers expose a usable browser tooltip", async (
   { context, page },
   testInfo,
 ) => {
-  const label = "第04集主线、史料扩展";
+  const label = "专题主线、史料扩展";
   await page.goto("/timeline?year=936");
 
   const article = page
@@ -808,7 +808,7 @@ test("inverse source markers retain their legend and mobile focus behavior", asy
   { page },
   testInfo,
 ) => {
-  const label = "第03、04、05集主线、史料扩展";
+  const label = "专题主线、史料扩展";
   await page.goto("/people?year=936&person=shi-jingtang");
 
   const panel = page.getByRole("region", { name: "石敬瑭" });
@@ -852,7 +852,7 @@ test("timeline source markers flip above at the viewport bottom", async (
   { page },
   testInfo,
 ) => {
-  const label = "第04集主线、史料扩展";
+  const label = "专题主线、史料扩展";
   await page.goto("/timeline?year=936");
 
   const article = page
@@ -904,7 +904,7 @@ test("timeline source markers flip above at the viewport bottom", async (
 test("inverse source markers flip above at the viewport bottom", async ({
   page,
 }) => {
-  const label = "第03、04、05集主线、史料扩展";
+  const label = "专题主线、史料扩展";
   await page.goto("/people?year=936&person=shi-jingtang");
 
   const panel = page.getByRole("region", { name: "石敬瑭" });

@@ -34,7 +34,7 @@ export const xiaoseseJinwang: Narrative = {
         ],
         "translation": "丞相带着剑佩上朝，百官侧目而无人敢言。外敌坐大，叹息已经太迟；忠臣受祸，赏罚失去公明。外戚占据守卫国家的要职，私家暗养武装。昔日秦朝的天子多么可叹，还在深宫里指望天下太平。"
       },
-      "interpretation": "诗栏据辽史71传本。节目另说“可怜二世秦天子”，未核相同传本，不混入诗全文。"
+      "interpretation": "诗栏据辽史71传本。"
     },
     {
       "id": "succession-and-yudu",

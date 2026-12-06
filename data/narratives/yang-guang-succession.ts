@@ -93,7 +93,7 @@ export const yangGuangSuccession: Narrative = {
     { id: "sui-2", title: "《隋书》卷2 · 高祖纪下", url: "https://zh.wikisource.org/zh-hans/隋書/卷02", note: "开皇二十年十月废杨勇、十一月立杨广；本文保留农历月份，不混作公历日期。" },
     { id: "sui-3", title: "《隋书》卷3 · 炀帝纪上", url: "https://zh.wikisource.org/zh-hans/隋書/卷03", note: "据杨广仪容才学、伐陈元帅、刻意矫饰与乐器断弦蒙尘；正面才能记载与形象经营并存，不由后事抹去前者。" },
     { id: "sui-45", title: "《隋书》卷45 · 房陵王勇传", url: "https://zh.wikisource.org/zh-hans/隋書/卷45", note: "主体依据。元妃心疾而卒与皇后怀疑毒杀分层，云氏子嗣表为三子；辞别皇后后才引张衡、遣宇文述结杨约。有关怨言按告发者转述处理，杨素的癫鬼说仅属阻申诉的奏言。" },
-    { id: "sui-61", title: "《隋书》卷61 · 宇文述传", url: "https://zh.wikisource.org/zh-hans/隋書/卷61", note: "据宇文述进言、携晋王金宝入关、与杨约共博佯败及杨约转告杨素。史书未说纸牌或麻将，不沿用节目点炮类比。" },
-    { id: "tongjian-179", title: "《资治通鉴》卷179 · 开皇二十年", url: "https://zh.wikisource.org/zh-hans/資治通鑑/卷179", note: "对读晋王府布置、宇文述游说、姬威告发、废立纪月、元旻与杨孝政及李纲劝谏、囚禁爬树。600年条包含前事追述，不把整段情节都定在同一年，也不把两书的宫中对白当成独立录音实录。" },
+    { id: "sui-61", title: "《隋书》卷61 · 宇文述传", url: "https://zh.wikisource.org/zh-hans/隋書/卷61", note: "据宇文述进言、携晋王金宝入关、与杨约共博佯败及杨约转告杨素。史书未详述所用的博具。" },
+    { id: "tongjian-179", title: "《资治通鉴》卷179 · 开皇二十年", url: "https://zh.wikisource.org/zh-hans/資治通鑑/卷179", note: "对读晋王府布置、宇文述游说、姬威告发、废立纪月、元旻与杨孝政及李纲劝谏、囚禁爬树。600年条包含前事追述，不把整段情节都定在同一年。宫中对答按两书各自的记载转述。" },
   ],
 };

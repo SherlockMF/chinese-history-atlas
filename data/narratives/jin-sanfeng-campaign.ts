@@ -90,7 +90,7 @@ export const jinSanfengCampaign: Narrative = {
           "end": 60
         }
       ],
-      "interpretation": "雨雪与寒困在两方史书中都有记录，节目中的萨满烧羊胛骨预报暴雪未在本节所核两传中得到确认。天气助战的记载不等于能证占卜有超自然效力。"
+      "interpretation": "雨雪与寒困在两方史书中都有记录，两传均未提及萨满烧羊胛骨预报暴雪。天气助战的记载不等于能证占卜有超自然效力。"
     },
     {
       "id": "opening-to-junzhou",

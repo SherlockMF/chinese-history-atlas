@@ -9,7 +9,7 @@ afterEach(cleanup);
 it.each([
   "later-tang-founded", "later-han-founded", "later-zhou-founded",
   "song-takes-jingnan", "song-takes-wuping", "song-conquers-later-shu",
-  "song-conquers-southern-han", "southern-tang-falls",
+  "song-conquers-southern-han", "southern-tang-falls", "jin-princes-war", "jin-li-te",
 ])("provides a sourced excerpt for the priority event %s", (eventId) => {
   render(<EventEvidence eventId={eventId} />);
   expect(screen.getByText("原文节录")).toBeVisible();

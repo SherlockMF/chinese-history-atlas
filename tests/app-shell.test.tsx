@@ -63,15 +63,15 @@ describe("MobileNav", () => {
 });
 
 describe("NotesPage", () => {
-  it("presents notes as a method and source entry rather than the main history", () => {
+  it("offers six research topics with a source ledger", () => {
     render(<NotesPage />);
 
     expect(notesMetadata.title).toBe("资料与校勘");
     expect(
       screen.getByRole("heading", { name: "资料与校勘" }),
     ).toBeVisible();
-    expect(screen.getByText(/方法与出处入口/)).toBeVisible();
-    expect(screen.getByText(/时间线、地图、人物与事件/)).toBeVisible();
+    expect(screen.getByText(/分六个主题查阅人物、地名和年代的史料依据/)).toBeVisible();
+    expect(screen.getByRole("heading", { name: "来源账本" })).toBeVisible();
   });
 });
 

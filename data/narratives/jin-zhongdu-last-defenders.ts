@@ -59,7 +59,7 @@ export const jinZhongduLastDefenders: Narrative = {
           "end": 7
         }
       ],
-      "interpretation": "节目用成吉思汗认为亲友离心的对白解释重新进攻。所核原典能确认南迁、乣军倒戈与再围城的先后，无法把完整的私人心理当作已证事实。"
+      "interpretation": "所核原典能确认南迁、乣军倒戈与再围城的先后，无法把完整的私人心理当作已证事实。"
     },
     {
       "id": "jau-army",
@@ -190,7 +190,7 @@ export const jinZhongduLastDefenders: Narrative = {
           "end": 8
         }
       ],
-      "interpretation": "节目提出中都风水、水源耗竭与报祖仇的解释；此节仅承接可核的两城位置和营建纪年，具体水利因果及纵火责任保留待核。"
+      "interpretation": "两城位置和营建纪年有据可查。水源变化如何影响选址、纵火责任归属，尚待核实。"
     }
   ],
   "sources": [

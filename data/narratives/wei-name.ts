@@ -49,7 +49,7 @@ export const weiName: Narrative = {
     { id: "sanguozhi-2", title: "《三国志》卷2 · 文帝纪", url: "https://zh.wikisource.org/zh-hans/三國志/卷02", note: "曹丕继魏王位及汉帝奉玺绶禅位条，用于说明曹魏国号与受禅的关系；禅位诏书的众望、天命措辞属于仪式中的政治表述。" },
     { id: "weishu-2", title: "《魏书》卷2 · 登国元年与天兴元年", url: "https://zh.wikisource.org/zh-hans/魏書/卷2", note: "386年即代王、改魏王；398年群臣议号、迁都、礼制与称帝。天兴元年的全年编年标题不可误读为正月已经改元，十二月条明记受玺、大赦、改年。" },
     { id: "weishu-24", title: "《魏书》卷24 · 崔玄伯传", url: "https://zh.wikisource.org/zh-hans/魏書/卷24", note: "崔宏字玄伯，魏书避孝文帝庙讳称字。魏者大名、神州之上国及慕容永奉进魏土在此，为国号议论，不是字典释义或拓跋直接继曹魏的证明。三国各国号完整沿革与吴蜀地名支线未在本篇展开。" },
-    { id: "weishu-4", title: "《魏书》卷4上 · 太延五年", url: "https://zh.wikisource.org/zh-hans/魏書/卷4上", note: "439年进取河西、牧犍请降及西域使者条。统一北方主要地区与全国统一分开；原稿鼎盛边界的具体线位未在本篇完成地图级考证。" },
+    { id: "weishu-4", title: "《魏书》卷4上 · 太延五年", url: "https://zh.wikisource.org/zh-hans/魏書/卷4上", note: "439年进取河西、牧犍请降及西域使者条。统一北方主要地区与全国统一分开；鼎盛时各段边界的确切走向仍待考。" },
     { id: "weishu-12", title: "《魏书》卷12 · 孝静纪", url: "https://zh.wikisource.org/zh-hans/魏書/卷12", note: "篇首追述元修西行与元善见被立，用于534年分裂节点；西魏正式建朝在535年，详见两魏分裂篇。帝数需说明是否计短暂拥立及追尊，本篇不报无口径的十二帝。" },
   ],
 };

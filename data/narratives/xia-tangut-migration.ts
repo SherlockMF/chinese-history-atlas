@@ -45,7 +45,7 @@ export const xiaTangutMigration: Narrative = {
           "end": 62
         }
       ],
-      "interpretation": "语系名称未专核，不以外貌类比或马超小说形象推定党项；转写候选未回听。"
+      "interpretation": "语系名称未专核，不以外貌类比或马超小说形象推定党项。"
     },
     {
       "id": "revenge-and-surnames",
@@ -106,7 +106,7 @@ export const xiaTangutMigration: Narrative = {
           "end": 42
         }
       ],
-      "interpretation": "拓跋宁丛据《隋书》；姓名音频候选未回听，各州以崌、奉、巖、遠等原文为准。"
+      "interpretation": "拓跋宁丛据《隋书》，各州以崌、奉、巖、遠等原文为准。"
     },
     {
       "id": "chici-decision",

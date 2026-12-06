@@ -110,7 +110,7 @@ export const xiaYuanhaoPalaceCrisis: Narrative = {
           "end": 60
         }
       ],
-      "interpretation": "没藏出家据清辑史是野利后安排，非元昊命超度。野利后与野利将领亲属关系有妹、从女异载，不笼统断成同胞两兄。谅祚1047在猎途生与另书遗腹说有异；宁令含义欢喜/大王亦异，解释不冒作定论，没藏黑云音频未回听。"
+      "interpretation": "没藏出家据清辑史是野利后安排，非元昊命超度。野利后与野利将领亲属关系有妹、从女异载，不笼统断成同胞两兄。谅祚1047在猎途生与另书遗腹说有异；宁令含义欢喜/大王亦异，解释不冒作定论。"
     },
     {
       "id": "taken-bride",
@@ -140,7 +140,7 @@ export const xiaYuanhaoPalaceCrisis: Narrative = {
           "end": 156
         }
       ],
-      "interpretation": "《西夏书事》卷18记先夺妇、再废后。没𠼪氏字形保留，不能仅凭转写作固定没移。不增写野利两子之外无其他儿子，清辑史另记早死薛哩。"
+      "interpretation": "《西夏书事》卷18记先夺妇、再废后。所引史籍作没𠼪氏，字形从原书。不增写野利两子之外无其他儿子，清辑史另记早死薛哩。"
     },
     {
       "id": "knife",
@@ -201,7 +201,7 @@ export const xiaYuanhaoPalaceCrisis: Narrative = {
           "end": 159
         }
       ],
-      "interpretation": "全节明确编辑解读。节目“人品最差”等排名和妻妾九人仅一善终的精确统计不作史实；各书五娶、七娶、纳妻妾人数口径不同。"
+      "interpretation": "全节明确编辑解读。各书有五娶、七娶等不同记载，统计纳妻妾人数的口径也不一致。"
     }
   ],
   "sources": [

@@ -143,7 +143,8 @@ test("Jin panorama, six narratives, event return and shared topics", async ({ pa
   const portrait = page.getByRole("img", { name: "苻坚画像", exact: true }).first();
   await expect.poll(() => portrait.evaluate((node: HTMLImageElement) => node.complete && node.naturalWidth > 0)).toBe(true);
   await page.goto(`${root}/sources`);
-  await expect(page.getByText(/未使用独立的两晋十六国逐字稿/)).toBeVisible();
+  await expect(page.getByText(/七篇长读所据的史籍/)).toBeVisible();
+  await expect(page.locator("main")).not.toContainText(/逐字稿|录音时间/);
   await checkWidth();
   await page.goto(`/explore/wei-unifies-north?year=439&series=jin-sixteen-kingdoms`);
   await expect(page.getByRole("link", { name: "返回时间线 · 439 年" })).toHaveAttribute("href", `${root}/timeline?year=439#timeline`);
